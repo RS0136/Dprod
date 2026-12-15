@@ -1,0 +1,42 @@
+# 既定値の一覧。コード中の既定引数の写しで、値の出所を「仮定」「v1」「文献」で区別する。
+# 値の正本は dprod/models/*.py と dprod/protocols.py。ここは人が読むための一覧。
+common:
+  dilution_rate_per_min: 0.0016667     # k = 1/600（v1）
+  horizon_min: 6000                    # T = 10 滞留時間（v1）
+  n_time_points: 601                   # 設計例・E6 は 1201
+  tolerance_fraction: 0.10             # T-conv：単独定常の 10%（v1）
+  breakdown_fraction: 0.01             # 破綻述語：密度が単独の 1% 未満
+  alpha_default: 1.0                   # プロトコル II の接種比（仮定）
+  relax_criterion: 1.0e-7              # 定常判定：チャンク間の相対変化
+
+tier0:                                  # 一般ケモスタット群集モデル（PM1–PM4）
+  integrator: {method: odeint_LSODA, rtol: 1.0e-10, atol: 1.0e-13}
+  receiver: {mu0: 0.01, K_B: 0.05, Y_B: 0.5, S_in: 2.0}                  # 仮定
+  v1_sender: {X_in: 20.0, V: 20.0, K_X: 1.0, Y: 2.5e-4, m: 2.0e-4}       # v1 の送り手（v1）
+  pm1: {eps: [0.002, 0.005, 0.01], grow_on_leak: false}
+  pm2: {N_in: [0.66, 0.70, 0.74], K_C: 0.05, K_N: 0.01, C_in: 2.0, Y_C: 0.5, Y_N: 5.0, sigma: 2.0, rule: [liebig, product]}
+  pm3_relay: {K_I: 0.1, K_W: 1.0, v_c: 0.081}
+  pm3_detox: {K_I: 0.1, y_T: 0.0103, v_d: 0.457, K_d: 0.01}
+  pm4: {eps: 0.01, K_I: 0.1, y_T: 0.0103, kill_over_k: 0.3}
+
+tier1:                                  # Weiße 2015 host-aware 細胞の鏡像ツイン
+  base_model: BioModels MODEL1502270000（文献）
+  integrator: {method: odeint_LSODA, rtol: 1.0e-8, atol: 1.0e-11, max_chunks: 12}
+  twin: {N_in: [600, 480, 455], K_N: 2.0, sigma_N: 3.0, w_p_max: 100.0, cnc: 0.01, L_eff: 10, spill: [100.0, 1000.0]}   # 仮定
+  mechanisms:                           # 拡張 X6（全て仮定）
+    INHIB: {K_I: 20.0}
+    ACID: {K_h: 20.0, beta: 25.0}
+    ANALOG: {kappa_x: 5.0e-4}
+    KILL: {kappa: 7.7e-3}
+    FEED: {y: 1.66}
+    LEAK: {eps: 0.2}
+  note: wpmax=600 は u=1 でウォッシュアウトしたので 100 に下げた。窒素律速で a が発散するため散逸項 spill（X2b）を足し、観測量はエネルギー充足 a/(K_gamma+a) とした。
+
+grids:
+  E1_tier0: {u_A: 対数 17 点 0.5–8（公称 1）, u_B: 16 点 0–0.6（公称 0.2）}
+  E1_tier1: {u: 13 点 0–0.6, nominal: [0.2, 0.2]}
+  E2: {u: 7 点 0–0.6, nominal: [0.2, 0.2], N_in: [600, 520, 480, 455, 420]}
+  E4_random: {n_communities: {2: 500, 3: 500, 4: 500, 5: 400, 6: 250}, u: [0.5, 1.0, 2.0]}
+  E3: {n_draws_per_mechanism: 300, mechanisms: [XENO, COMP, INHIB, ACID, ANALOG, KILL, FEED], nominal: [0.2, 0.2]}
+
+seeds: 乱数種は各スクリプトの引数（群集番号・抽出番号）から決定的に決まる

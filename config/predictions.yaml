@@ -1,0 +1,94 @@
+# 事前登録する予測と閾値（H0–H6）。
+# このファイルは実験 E0–E8 の実行前（2026-12-13）に固定した。実行後は編集しない。
+# 判定は experiments/judge.py が results/ の要約から機械的に行う。
+registered: 2026-12-13
+H0:
+  claim: v1 の D は v2 の送り手起因成分として再現され、単独基準は存在コストを同じ数に入れる
+  tests:
+    - id: H0a
+      text: v1 の漏れのある 15 シナリオで環境・細胞内階層の M0 < 1e-6
+      threshold: 1.0e-6
+    - id: H0b
+      text: 同 15 シナリオで D_A = D_v1（1% 以内、喪失のない階層）
+      rel_tol: 0.01
+    - id: H0c
+      text: 集団階層の M0 = (1-密度比)/0.1。eps=0.3 で 6.9/4.0/3.5、eps=0.1 で 1.3/1.3/0.35（酵母/E. coli/L. lactis）
+      expected: {eps0.3: [6.9, 4.0, 3.5], eps0.1: [1.3, 1.3, 0.35]}
+      rel_tol: 0.05
+    - id: H0d
+      text: 全シナリオで M0 <= D_removal
+  falsified_if: 単一栄養のケモスタットで内部階層の M0 != 0
+H1:
+  claim: 同時最悪値は片側ずつの最悪値を超え、線形応答域では積則に従う
+  tests:
+    - id: H1a
+      text: M_AB <= 1 の範囲で xi in [0.9, 1.1]
+      range: [0.9, 1.1]
+    - id: H1b
+      text: 同範囲で rho_1 >= 0.99
+      threshold: 0.99
+    - id: H1c
+      text: M_A, M_B > M0 のシナリオの 8 割以上で D_x > 0
+      threshold: 0.8
+    - id: H1d
+      text: Tier 1 で極大長方形が 2 つ以上あるパレート前線が現れる
+  falsified_if: 線形域でも xi が広く散る
+H2:
+  claim: 共有するが律速でない資源では環境は大きく動いても生理は動かず、予算を超えた瞬間に切り替わる
+  tests:
+    - id: H2a
+      text: 切り替え境界は予算不等式で予測できる（Tier 0 は厳密、Tier 1 は活動の単位で 10% 以内）
+      rel_tol: 0.10
+    - id: H2b
+      text: 曝露較正許容幅では境界が D_env = 1 に乗る
+    - id: H2c
+      text: 対称なツインで sign log[D(A->B)/D(B->A)] = sign(u_B - u_A)
+  falsified_if: 境界が予算で決まらない。非対称の符号が負荷の大小と合わない
+H3:
+  claim: 階層別の符号パターンが機構のクラスを決める
+  tests:
+    - id: H3a
+      text: 定常の（残存基質, 成長率, 密度）符号。競合 (0,0,-)、阻害 (+,0,-)、殺傷 (+,+,-)、給餌 (0,0,+)
+      expected: {COMP: [0, 0, -1], INHIB: [1, 0, -1], KILL: [1, 1, -1], FEED: [0, 0, 1]}
+    - id: H3b
+      text: パラメータ抽出で 4 クラスの同定精度 9 割以上（偶然 25%）
+      threshold: 0.9
+    - id: H3c
+      text: 媒介不等式は媒介型で成立し、未宣言経路・直接型で破れる
+  falsified_if: 符号が機構内で安定しない。媒介不等式が完全な宣言の下で破れる
+H4:
+  claim: 判定はペアから合成できないが、曝露予算は合成できる
+  tests:
+    - id: H4a
+      text: 私有ニッチの送り手で静的偏差が厳密に加法的
+      rel_tol: 1.0e-6
+    - id: H4b
+      text: D <= 1 の範囲で動的偏差の和からのずれは 2 割以内
+      rel_tol: 0.2
+    - id: H4c
+      text: 加法型の無作為群集で臨界サイズ N* が floor(1/<D_pair>) ± 1
+      tol: 1
+    - id: H4d
+      text: 予算による認証は健全（安全と判定して実際は許容外が 0 件）
+      expected_false_safe: 0
+  falsified_if: 予算認証に偽の「安全」が出る
+H5:
+  claim: 平均が拘束される観測量では分布だけが変化を示す
+  tests:
+    - id: H5a
+      text: 死亡のないケモスタット定常で平均成長率の D_stat <= 1e-6 のまま成長率分布の W1 > 1 となる活動が存在する
+      thresholds: {mean: 1.0e-6, w1: 1.0}
+    - id: H5b
+      text: 履歴のある切り替えでは環境が許容内に戻った後も W1 > 1 が 1 滞留時間以上続く
+      min_residence_times: 1.0
+  falsified_if: 分布の変化が常に平均の変化で説明できる
+H6:
+  claim: 判定はプロトコルに依存し、侵入は定常ステップ以上になることが多い
+  tests:
+    - id: H6a
+      text: 9 割以上のシナリオで D_II >= D_I
+      threshold: 0.9
+    - id: H6b
+      text: 単安定の受け手で D_irr ≈ 0、双安定・絶滅で > 0
+      zero_tol: 1.0e-3
+  falsified_if: 比 D_II/D_I が系統的に 1 未満
