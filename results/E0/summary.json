@@ -1,0 +1,4762 @@
+{
+ "calibration": {
+  "yeast": {
+   "S_star": 2.0,
+   "J_star": 54.819705724326624,
+   "R_J": 0.42389345190307864,
+   "Sin": 34.89182343459597,
+   "nB_star": 0.001,
+   "R_y": {
+    "medium": 1.0000000000000007,
+    "particle": 0.5603281147425199,
+    "molecule_c": 0.6852896560629617,
+    "molecule_s:AcAld": 0.3381694046765676,
+    "complex_c": 0.42389345190307864,
+    "complex_s:PDC": 0.5603281147425199,
+    "individual": 0.42389345190307864,
+    "population": 0.0
+   },
+   "xeno": {
+    "qX": 7.466666666666668,
+    "X": 0.595744680851064,
+    "nA": 0.004331306990881459
+   },
+   "g_closed_weakest": 18.00164111361873,
+   "g_v1": 18.0
+  },
+  "ecoli": {
+   "S_star": 0.05,
+   "J_star": 32.45524848043398,
+   "R_J": 0.051089038127034296,
+   "Sin": 1.997314908826039,
+   "nB_star": 0.0001,
+   "R_y": {
+    "medium": 0.9999999999999951,
+    "particle": -0.03833439365423584,
+    "molecule_c": 0.13981457846475626,
+    "molecule_s:GLN": 0.11166143136055062,
+    "complex_c": 0.051089038127034296,
+    "complex_s:vgs": -0.03833439365423584,
+    "complex_s:AMP": 2.1707193115329666,
+    "individual": 0.051089038127034296,
+    "population": 0.0
+   },
+   "xeno": {
+    "qX": 7.466666666666668,
+    "X": 0.595744680851064,
+    "nA": 0.004331306990881459
+   },
+   "g_closed_weakest": 269.7258669291638,
+   "g_v1": 270.0
+  },
+  "lactis": {
+   "S_star": 30.0,
+   "J_star": 329.7300944675259,
+   "R_J": 0.004908924741378042,
+   "Sin": 227.8380566805155,
+   "nB_star": 0.001,
+   "R_y": {
+    "medium": 0.9999999999999951,
+    "particle": 0.004808245110730473,
+    "molecule_c": 0.002873570865871449,
+    "molecule_s:pyruvate": 0.005519626966648732,
+    "complex_c": 0.004908924741378042,
+    "complex_s:R2": 0.005016327840610249,
+    "individual": 0.004908924741333634,
+    "population": 0.0
+   },
+   "xeno": {
+    "qX": 7.466666666666668,
+    "X": 0.595744680851064,
+    "nA": 0.004331306990881459
+   },
+   "g_closed_weakest": 14.989511801522367,
+   "g_v1": 15.0
+  },
+  "cell": {
+   "S_star": 38.544507160023784,
+   "J_star": 333333.3432142023,
+   "R_J": 0.8900719502099936,
+   "Sin": 385.44507160023784,
+   "nB_star": 1.7345027707858864e-06,
+   "R_y": {
+    "medium": 0.9999999999999951,
+    "particle": 0.8900719276352936,
+    "molecule_c": 0.9477668664565988,
+    "complex_c": 0.8900719502099936,
+    "complex_s:r_14": 1.0378917216144141,
+    "individual": 0.8900719225743552,
+    "population": 0.0
+   },
+   "xeno": {
+    "qX": 7.466666666666668,
+    "X": 0.595744680851064,
+    "nA": 0.004331306990881459
+   },
+   "g_closed_weakest": 10.010010010010008,
+   "g_v1": 10.0
+  }
+ },
+ "scenarios": [
+  {
+   "receiver": "yeast",
+   "leak": 0,
+   "baseline_drift": 2.6645352591003757e-15,
+   "alone_drift": 2.6645352591003757e-15,
+   "density_ratio": 1.0,
+   "nA_baseline": 0.004331306990881459,
+   "X_baseline": 0.595744680851064,
+   "qX_baseline": 7.466666666666668,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 9.531984651717888e-14,
+   "D_v1_layer": {
+    "medium": 3.9968028886505635e-14,
+    "particle": 6.426123466504149e-14,
+    "molecule_c": 9.531984651717888e-14,
+    "molecule_s": 4.3908203847138637e-14,
+    "complex_c": 2.0738315943050877e-14,
+    "complex_s": 7.749148886078533e-14,
+    "individual": 4.163336342344328e-15,
+    "population": 1.6653345369377348e-14
+   },
+   "D_v1_step": {
+    "0.5": 3.9968028886505635e-14,
+    "2.0": 3.780072627355382e-14,
+    "4.0": 9.531984651717888e-14,
+    "8.0": 7.749148886078533e-14
+   },
+   "attained": {
+    "quantity": "molecule_c",
+    "u": 4.0
+   },
+   "lost_at": [],
+   "D_removal": 5.292101678297535e-14,
+   "D_removal_layer": {
+    "medium": 3.9968028886505635e-14,
+    "particle": 5.292101678297535e-14,
+    "molecule_c": 2.572122842527049e-14,
+    "molecule_s": 1.502122763191585e-14,
+    "complex_c": 1.8146026450169518e-14,
+    "complex_s": 3.0240581018843055e-14,
+    "individual": 3.642919299551288e-15,
+    "population": 1.4432899320127035e-14
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 2.6645352591003757e-14,
+      "particle": 1.701032682309922e-14,
+      "molecule_c": 1.8156161241367404e-14,
+      "molecule_s": 8.08835334026238e-15,
+      "complex_c": 1.0369157971525439e-14,
+      "complex_s": 1.5120290509421528e-14,
+      "individual": 2.081668171172164e-15,
+      "population": 1.554312234475219e-14
+     },
+     "MA": {
+      "medium": 4.440892098500626e-14,
+      "particle": 7.371141623342994e-14,
+      "molecule_c": 1.0742395401142381e-13,
+      "molecule_s": 4.0441766701311904e-14,
+      "complex_c": 2.5922894928813597e-14,
+      "complex_s": 8.127156148814071e-14,
+      "individual": 5.204170427930411e-15,
+      "population": 1.9984014443252818e-14
+     },
+     "DA": {
+      "medium": 1.7763568394002505e-14,
+      "particle": 5.670108941033072e-14,
+      "molecule_c": 8.92677927700564e-14,
+      "molecule_s": 3.2353413361049526e-14,
+      "complex_c": 1.5553736957288158e-14,
+      "complex_s": 6.615127097871919e-14,
+      "individual": 3.122502256758247e-15,
+      "population": 4.440892098500626e-15
+     },
+     "Dv1_same_tol": {
+      "medium": 3.9968028886505635e-14,
+      "particle": 6.426123466504149e-14,
+      "molecule_c": 9.531984651717888e-14,
+      "molecule_s": 4.3908203847138637e-14,
+      "complex_c": 2.0738315943050877e-14,
+      "complex_s": 7.749148886078533e-14,
+      "individual": 4.163336342344328e-15,
+      "population": 1.6653345369377348e-14
+     },
+     "Drem_same_tol": {
+      "medium": 3.9968028886505635e-14,
+      "particle": 5.292101678297535e-14,
+      "molecule_c": 2.572122842527049e-14,
+      "molecule_s": 1.502122763191585e-14,
+      "complex_c": 1.8146026450169518e-14,
+      "complex_s": 3.0240581018843055e-14,
+      "individual": 3.642919299551288e-15,
+      "population": 1.4432899320127035e-14
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 2.6645352591003757e-14,
+      "particle": 1.701032682309922e-14,
+      "molecule_c": 1.8156161241367404e-14,
+      "molecule_s": 8.08835334026238e-15,
+      "complex_c": 1.0369157971525439e-14,
+      "complex_s": 1.5120290509421528e-14,
+      "individual": 1.040834085586082e-14,
+      "population": 1.554312234475219e-14
+     },
+     "MA": {
+      "medium": 4.440892098500626e-14,
+      "particle": 7.371141623342994e-14,
+      "molecule_c": 1.0742395401142381e-13,
+      "molecule_s": 4.0441766701311904e-14,
+      "complex_c": 2.5922894928813597e-14,
+      "complex_s": 8.127156148814071e-14,
+      "individual": 2.6020852139652053e-14,
+      "population": 1.9984014443252818e-14
+     },
+     "DA": {
+      "medium": 1.7763568394002505e-14,
+      "particle": 5.670108941033072e-14,
+      "molecule_c": 8.92677927700564e-14,
+      "molecule_s": 3.2353413361049526e-14,
+      "complex_c": 1.5553736957288158e-14,
+      "complex_s": 6.615127097871919e-14,
+      "individual": 1.5612511283791232e-14,
+      "population": 4.440892098500626e-15
+     },
+     "Dv1_same_tol": {
+      "medium": 3.9968028886505635e-14,
+      "particle": 6.426123466504149e-14,
+      "molecule_c": 9.531984651717888e-14,
+      "molecule_s": 4.3908203847138637e-14,
+      "complex_c": 2.0738315943050877e-14,
+      "complex_s": 7.749148886078533e-14,
+      "individual": 2.081668171172164e-14,
+      "population": 1.6653345369377348e-14
+     },
+     "Drem_same_tol": {
+      "medium": 3.9968028886505635e-14,
+      "particle": 5.292101678297535e-14,
+      "molecule_c": 2.572122842527049e-14,
+      "molecule_s": 1.502122763191585e-14,
+      "complex_c": 1.8146026450169518e-14,
+      "complex_s": 3.0240581018843055e-14,
+      "individual": 1.8214596497756437e-14,
+      "population": 1.4432899320127035e-14
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 4.884981308350689e-14,
+     "particle": 4.15807989009092e-14,
+     "molecule_c": 4.236437622985728e-14,
+     "molecule_s": 2.079862287496041e-14,
+     "complex_c": 2.0738315943050877e-14,
+     "complex_s": 3.780072627355382e-14,
+     "individual": 1.951563910473904e-14,
+     "population": 1.1102230246251565e-14
+    },
+    "MA": {
+     "medium": 4.884981308350689e-14,
+     "particle": 5.481105309665304e-14,
+     "molecule_c": 4.539040310341851e-14,
+     "molecule_s": 2.8886976215222787e-14,
+     "complex_c": 2.0738315943050877e-14,
+     "complex_s": 4.3470835214586894e-14,
+     "individual": 1.951563910473904e-14,
+     "population": 1.1102230246251565e-14
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": null,
+   "eps_model": 0,
+   "v1_published": {
+    "D": 0,
+    "D_removal": 0,
+    "density_ratio": 1,
+    "lost_at": []
+   },
+   "rel_err_D": 9.531984651717888e-14,
+   "rel_err_Drem": 5.292101678297535e-14
+  },
+  {
+   "receiver": "yeast",
+   "leak": 0.001,
+   "baseline_drift": 2.6645352591003757e-15,
+   "alone_drift": 2.6645352591003757e-15,
+   "density_ratio": 0.9989445560497435,
+   "nA_baseline": 0.004339434507118565,
+   "X_baseline": 0.5940488841657812,
+   "qX_baseline": 7.453333333333334,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 0.1295030702235267,
+   "D_v1_layer": {
+    "medium": 0.1295030702235267,
+    "particle": 0.07319243523576587,
+    "molecule_c": 0.08902368966316533,
+    "molecule_s": 0.04423263198195711,
+    "complex_c": 0.0553787737508851,
+    "complex_s": 0.07319243498112504,
+    "individual": 0.011075754750176978,
+    "population": 0.0774338393854345
+   },
+   "D_v1_step": {
+    "0.5": 0.009605927295450734,
+    "2.0": 0.018718218013308308,
+    "4.0": 0.05581571609914682,
+    "8.0": 0.1295030702235267
+   },
+   "attained": {
+    "quantity": "medium",
+    "u": 8.0
+   },
+   "lost_at": [],
+   "D_removal": 0.018014701769077934,
+   "D_removal_layer": {
+    "medium": 0.018014701769077934,
+    "particle": 0.010081469634714136,
+    "molecule_c": 0.012339874098603994,
+    "molecule_s": 0.006083289319801891,
+    "complex_c": 0.007626634896904008,
+    "complex_s": 0.01008147026681221,
+    "individual": 0.0015253269793808586,
+    "population": 0.010565030884301368
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 2.6645352591003757e-14,
+      "particle": 1.890036313677691e-14,
+      "molecule_c": 2.118218811492864e-14,
+      "molecule_s": 1.0399311437480204e-14,
+      "complex_c": 1.0369157971525439e-14,
+      "complex_s": 1.701032682309922e-14,
+      "individual": 2.081668171172164e-15,
+      "population": 0.010565590891552111
+     },
+     "MA": {
+      "medium": 0.12950307022350893,
+      "particle": 0.07319243523575074,
+      "molecule_c": 0.08902368966314718,
+      "molecule_s": 0.04423263198194902,
+      "complex_c": 0.05537877375087862,
+      "complex_s": 0.07319243498110993,
+      "individual": 0.011075754750175677,
+      "population": 0.08799943027697105
+     },
+     "DA": {
+      "medium": 0.1295030702234823,
+      "particle": 0.07319243523573184,
+      "molecule_c": 0.089023689663126,
+      "molecule_s": 0.044232631981938615,
+      "complex_c": 0.055378773750868256,
+      "complex_s": 0.07319243498109292,
+      "individual": 0.011075754750173595,
+      "population": 0.07743383938541894
+     },
+     "Dv1_same_tol": {
+      "medium": 0.1295030702235267,
+      "particle": 0.07319243523576587,
+      "molecule_c": 0.08902368966316533,
+      "molecule_s": 0.04423263198195711,
+      "complex_c": 0.0553787737508851,
+      "complex_s": 0.07319243498112504,
+      "individual": 0.011075754750176978,
+      "population": 0.0774338393854345
+     },
+     "Drem_same_tol": {
+      "medium": 0.018014701769077934,
+      "particle": 0.010081469634714136,
+      "molecule_c": 0.012339874098603994,
+      "molecule_s": 0.006083289319801891,
+      "complex_c": 0.007626634896904008,
+      "complex_s": 0.01008147026681221,
+      "individual": 0.0015253269793808586,
+      "population": 0.010565030884301368
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 2.6645352591003757e-14,
+      "particle": 1.890036313677691e-14,
+      "molecule_c": 2.118218811492864e-14,
+      "molecule_s": 1.0399311437480204e-14,
+      "complex_c": 1.0369157971525439e-14,
+      "complex_s": 1.701032682309922e-14,
+      "individual": 1.040834085586082e-14,
+      "population": 0.010554439502564739
+     },
+     "MA": {
+      "medium": 0.12950307022350893,
+      "particle": 0.07319243523575074,
+      "molecule_c": 0.08902368966314718,
+      "molecule_s": 0.04423263198194902,
+      "complex_c": 0.05537877375087862,
+      "complex_s": 0.07319243498110993,
+      "individual": 0.05537877375087838,
+      "population": 0.0879065518106592
+     },
+     "DA": {
+      "medium": 0.1295030702234823,
+      "particle": 0.07319243523573184,
+      "molecule_c": 0.089023689663126,
+      "molecule_s": 0.044232631981938615,
+      "complex_c": 0.055378773750868256,
+      "complex_s": 0.07319243498109292,
+      "individual": 0.05537877375086797,
+      "population": 0.07735211230809447
+     },
+     "Dv1_same_tol": {
+      "medium": 0.1295030702235267,
+      "particle": 0.07319243523576587,
+      "molecule_c": 0.08902368966316533,
+      "molecule_s": 0.04423263198195711,
+      "complex_c": 0.0553787737508851,
+      "complex_s": 0.07319243498112504,
+      "individual": 0.05537877375088489,
+      "population": 0.07735211230811001
+     },
+     "Drem_same_tol": {
+      "medium": 0.018014701769077934,
+      "particle": 0.010081469634714136,
+      "molecule_c": 0.012339874098603994,
+      "molecule_s": 0.006083289319801891,
+      "complex_c": 0.007626634896904008,
+      "complex_s": 0.01008147026681221,
+      "individual": 0.007626634896904292,
+      "population": 0.01055388008637026
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 0.029410926573070206,
+     "particle": 0.016511244966377323,
+     "molecule_c": 0.02016909795769793,
+     "molecule_s": 0.009967958833266477,
+     "complex_c": 0.012491370377951606,
+     "complex_s": 0.016511255979184215,
+     "individual": 0.012491370377951698,
+     "population": 0.011764522880889361
+    },
+    "MA": {
+     "medium": 0.27506537538608433,
+     "particle": 0.15700826583098929,
+     "molecule_c": 0.18976707652076832,
+     "molecule_s": 0.09503634109099585,
+     "complex_c": 0.11881144255772913,
+     "complex_s": 0.1570084643430021,
+     "individual": 0.11881144255772885,
+     "population": 0.09928008047343173
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": 18.00164111361873,
+   "eps_model": 0.001,
+   "v1_published": {
+    "D": 0.13,
+    "D_removal": 0.018,
+    "density_ratio": 0.999,
+    "lost_at": []
+   },
+   "rel_err_D": -0.0038225367421024226,
+   "rel_err_Drem": 0.0008167649487742512
+  },
+  {
+   "receiver": "yeast",
+   "leak": 0.01,
+   "baseline_drift": 2.6645352591003757e-15,
+   "alone_drift": 2.6645352591003757e-15,
+   "density_ratio": 0.9892645037284408,
+   "nA_baseline": 0.004413875598086124,
+   "X_baseline": 0.5789473684210527,
+   "qX_baseline": 7.333333333333334,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 1.238540095382179,
+   "D_v1_layer": {
+    "medium": 1.238540095382179,
+    "particle": 0.7572277251259703,
+    "molecule_c": 0.876278147974391,
+    "molecule_s": 0.46378636891399133,
+    "complex_c": 0.5736523807201345,
+    "complex_s": 0.7572277552695017,
+    "individual": 0.11473047614402697,
+    "population": 0.9134484577157359
+   },
+   "D_v1_step": {
+    "0.5": 0.09858939753509377,
+    "2.0": 0.18952161900168019,
+    "4.0": 0.5547383298222641,
+    "8.0": 1.238540095382179
+   },
+   "attained": {
+    "quantity": "medium",
+    "u": 8.0
+   },
+   "lost_at": [],
+   "D_removal": 0.18603153451427046,
+   "D_removal_layer": {
+    "medium": 0.18603153451427046,
+    "particle": 0.10295491876957001,
+    "molecule_c": 0.1269205879134102,
+    "molecule_s": 0.062018715280173844,
+    "complex_c": 0.0778733494054152,
+    "complex_s": 0.102954923465146,
+    "individual": 0.015574669881083008,
+    "population": 0.1085142266668797
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 2.6645352591003757e-14,
+      "particle": 1.701032682309922e-14,
+      "molecule_c": 1.8156161241367404e-14,
+      "molecule_s": 6.932874291653469e-15,
+      "complex_c": 9.073013225084759e-15,
+      "complex_s": 1.5120290509421528e-14,
+      "individual": 1.821459649775644e-15,
+      "population": 0.10851997854060465
+     },
+     "MA": {
+      "medium": 1.238540095382159,
+      "particle": 0.7572277251259646,
+      "molecule_c": 0.8762781479743789,
+      "molecule_s": 0.4637863689139867,
+      "complex_c": 0.5736523807201267,
+      "complex_s": 0.7572277552694904,
+      "individual": 0.1147304761440254,
+      "population": 1.0219684362563237
+     },
+     "DA": {
+      "medium": 1.2385400953821324,
+      "particle": 0.7572277251259476,
+      "molecule_c": 0.8762781479743607,
+      "molecule_s": 0.4637863689139798,
+      "complex_c": 0.5736523807201176,
+      "complex_s": 0.7572277552694753,
+      "individual": 0.11473047614402358,
+      "population": 0.913448457715719
+     },
+     "Dv1_same_tol": {
+      "medium": 1.238540095382179,
+      "particle": 0.7572277251259703,
+      "molecule_c": 0.876278147974391,
+      "molecule_s": 0.46378636891399133,
+      "complex_c": 0.5736523807201345,
+      "complex_s": 0.7572277552695017,
+      "individual": 0.11473047614402697,
+      "population": 0.9134484577157359
+     },
+     "Drem_same_tol": {
+      "medium": 0.18603153451427046,
+      "particle": 0.10295491876957001,
+      "molecule_c": 0.1269205879134102,
+      "molecule_s": 0.062018715280173844,
+      "complex_c": 0.0778733494054152,
+      "complex_s": 0.102954923465146,
+      "individual": 0.015574669881083008,
+      "population": 0.1085142266668797
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 2.6645352591003757e-14,
+      "particle": 1.701032682309922e-14,
+      "molecule_c": 1.8156161241367404e-14,
+      "molecule_s": 6.932874291653469e-15,
+      "complex_c": 9.073013225084759e-15,
+      "complex_s": 1.5120290509421528e-14,
+      "individual": 9.107298248878218e-15,
+      "population": 0.1073549627155923
+     },
+     "MA": {
+      "medium": 1.238540095382159,
+      "particle": 0.7572277251259646,
+      "molecule_c": 0.8762781479743789,
+      "molecule_s": 0.4637863689139867,
+      "complex_c": 0.5736523807201267,
+      "complex_s": 0.7572277552694904,
+      "individual": 0.573652380720127,
+      "population": 1.0109970979192429
+     },
+     "DA": {
+      "medium": 1.2385400953821324,
+      "particle": 0.7572277251259476,
+      "molecule_c": 0.8762781479743607,
+      "molecule_s": 0.4637863689139798,
+      "complex_c": 0.5736523807201176,
+      "complex_s": 0.7572277552694753,
+      "individual": 0.5736523807201179,
+      "population": 0.9036421352036506
+     },
+     "Dv1_same_tol": {
+      "medium": 1.238540095382179,
+      "particle": 0.7572277251259703,
+      "molecule_c": 0.876278147974391,
+      "molecule_s": 0.46378636891399133,
+      "complex_c": 0.5736523807201345,
+      "complex_s": 0.7572277552695017,
+      "individual": 0.5736523807201348,
+      "population": 0.9036421352036672
+     },
+     "Drem_same_tol": {
+      "medium": 0.18603153451427046,
+      "particle": 0.10295491876957001,
+      "molecule_c": 0.1269205879134102,
+      "molecule_s": 0.062018715280173844,
+      "complex_c": 0.0778733494054152,
+      "complex_s": 0.102954923465146,
+      "individual": 0.07787334940541503,
+      "population": 0.10734927259108629
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 0.2941232956704942,
+     "particle": 0.16810213353094663,
+     "molecule_c": 0.20300742600082897,
+     "molecule_s": 0.10177071027481316,
+     "complex_c": 0.12721042874562427,
+     "complex_s": 0.16810213808345253,
+     "individual": 0.1272104287456251,
+     "population": 0.1195498766666836
+    },
+    "MA": {
+     "medium": 2.544920282053472,
+     "particle": 1.7284449887020894,
+     "molecule_c": 1.8744491091585962,
+     "molecule_s": 1.0814035452658328,
+     "complex_c": 1.3120964677734452,
+     "complex_s": 1.728445799202489,
+     "individual": 1.3120964677734452,
+     "population": 1.1232146428506617
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": 18.45133541281018,
+   "eps_model": 0.01,
+   "v1_published": {
+    "D": 1.24,
+    "D_removal": 0.186,
+    "density_ratio": 0.989,
+    "lost_at": []
+   },
+   "rel_err_D": -0.0011773424337265803,
+   "rel_err_Drem": 0.00016954039930361375
+  },
+  {
+   "receiver": "yeast",
+   "leak": 0.1,
+   "baseline_drift": 3.1086244689504383e-15,
+   "alone_drift": 2.6645352591003757e-15,
+   "density_ratio": 0.8707377154307985,
+   "nA_baseline": 0.005314590301003343,
+   "X_baseline": 0.44230769230769246,
+   "qX_baseline": 6.133333333333335,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 8.946943391985073,
+   "D_v1_layer": {
+    "medium": 4.583132544000066,
+    "particle": 3.989053717671149,
+    "molecule_c": 3.756979025724771,
+    "molecule_s": 2.6541339068594465,
+    "complex_c": 3.0467021610207783,
+    "complex_s": 3.9890539973882655,
+    "individual": 0.6093404322041558,
+    "population": 8.946943391985073
+   },
+   "D_v1_step": {
+    "0.5": 1.335869552565303,
+    "2.0": 2.3472586970433196,
+    "4.0": 8.946943391985073,
+    "8.0": 4.017931401512229
+   },
+   "attained": {
+    "quantity": "population",
+    "u": 4.0
+   },
+   "lost_at": [
+    8.0
+   ],
+   "D_removal": 2.7196289242577554,
+   "D_removal_layer": {
+    "medium": 2.7196289242577554,
+    "particle": 1.291951961631011,
+    "molecule_c": 1.7582477133089318,
+    "molecule_s": 0.763086949327173,
+    "complex_c": 0.9754412675015149,
+    "complex_s": 1.291950854543724,
+    "individual": 0.19508825350030304,
+    "population": 1.4844359097098054
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 3.108624468950438e-14,
+      "particle": 1.890036313677691e-14,
+      "molecule_c": 2.2695201551709255e-14,
+      "molecule_s": 1.1554790486089116e-14,
+      "complex_c": 1.1665302717966119e-14,
+      "complex_s": 2.07903994504546e-14,
+      "individual": 2.081668171172164e-15,
+      "population": 1.4845145935277302
+     },
+     "MA": {
+      "medium": 4.583132544000044,
+      "particle": 3.9890537176711414,
+      "molecule_c": 3.756979025724756,
+      "molecule_s": 2.65413390685944,
+      "complex_c": 3.0467021610207694,
+      "complex_s": 3.9890539973882544,
+      "individual": 0.609340432204154,
+      "population": 10.431457985512784
+     },
+     "DA": {
+      "medium": 4.583132544000013,
+      "particle": 3.9890537176711223,
+      "molecule_c": 3.7569790257247333,
+      "molecule_s": 2.6541339068594283,
+      "complex_c": 3.046702161020758,
+      "complex_s": 3.9890539973882335,
+      "individual": 0.6093404322041519,
+      "population": 8.946943391985053
+     },
+     "Dv1_same_tol": {
+      "medium": 4.583132544000066,
+      "particle": 3.989053717671149,
+      "molecule_c": 3.756979025724771,
+      "molecule_s": 2.6541339068594465,
+      "complex_c": 3.0467021610207783,
+      "complex_s": 3.9890539973882655,
+      "individual": 0.6093404322041558,
+      "population": 8.946943391985073
+     },
+     "Drem_same_tol": {
+      "medium": 2.7196289242577554,
+      "particle": 1.291951961631011,
+      "molecule_c": 1.7582477133089318,
+      "molecule_s": 0.763086949327173,
+      "complex_c": 0.9754412675015149,
+      "complex_s": 1.291950854543724,
+      "individual": 0.19508825350030304,
+      "population": 1.4844359097098054
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": true
+    },
+    "alone10": {
+     "M0": {
+      "medium": 3.108624468950438e-14,
+      "particle": 1.890036313677691e-14,
+      "molecule_c": 2.2695201551709255e-14,
+      "molecule_s": 1.1554790486089116e-14,
+      "complex_c": 1.1665302717966119e-14,
+      "complex_s": 2.07903994504546e-14,
+      "individual": 1.040834085586082e-14,
+      "population": 1.2926228456920164
+     },
+     "MA": {
+      "medium": 4.583132544000044,
+      "particle": 3.9890537176711414,
+      "molecule_c": 3.756979025724756,
+      "molecule_s": 2.65413390685944,
+      "complex_c": 3.0467021610207694,
+      "complex_s": 3.9890539973882544,
+      "individual": 3.04670216102077,
+      "population": 9.083063894917762
+     },
+     "DA": {
+      "medium": 4.583132544000013,
+      "particle": 3.9890537176711223,
+      "molecule_c": 3.7569790257247333,
+      "molecule_s": 2.6541339068594283,
+      "complex_c": 3.046702161020758,
+      "complex_s": 3.9890539973882335,
+      "individual": 3.0467021610207596,
+      "population": 7.790441049225746
+     },
+     "Dv1_same_tol": {
+      "medium": 4.583132544000066,
+      "particle": 3.989053717671149,
+      "molecule_c": 3.756979025724771,
+      "molecule_s": 2.6541339068594465,
+      "complex_c": 3.0467021610207783,
+      "complex_s": 3.9890539973882655,
+      "individual": 3.046702161020779,
+      "population": 7.7904410492257625
+     },
+     "Drem_same_tol": {
+      "medium": 2.7196289242577554,
+      "particle": 1.291951961631011,
+      "molecule_c": 1.7582477133089318,
+      "molecule_s": 0.763086949327173,
+      "complex_c": 0.9754412675015149,
+      "complex_s": 1.291950854543724,
+      "individual": 0.975441267501515,
+      "population": 1.292554332724155
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": true
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 2.866821978398213,
+     "particle": 2.0044348078015553,
+     "molecule_c": 2.1360806616260017,
+     "molecule_s": 1.2623787930645387,
+     "complex_c": 1.5225505381464852,
+     "complex_s": 2.004439335695242,
+     "individual": 1.5225505381464852,
+     "population": 1.4174392878383069
+    },
+    "MA": {
+     "medium": 4.799884062223647,
+     "particle": 4.475221308240885,
+     "molecule_c": 4.0694671904388935,
+     "molecule_s": 3.019819252108037,
+     "complex_c": 3.4267958602004045,
+     "complex_s": 4.476488463698139,
+     "individual": 3.426795860200405,
+     "population": 1.4174392878383069
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": true,
+     "4.0": true,
+     "8.0": true
+    }
+   },
+   "g_closed": 24.538935731851236,
+   "eps_model": 0.1,
+   "v1_published": {
+    "D": 8.95,
+    "D_removal": 2.72,
+    "density_ratio": 0.871,
+    "lost_at": [
+     8
+    ]
+   },
+   "rel_err_D": -0.0003415204485951451,
+   "rel_err_Drem": -0.00013642490523702033
+  },
+  {
+   "receiver": "yeast",
+   "leak": 0.3,
+   "baseline_drift": 4.720414885623125e-15,
+   "alone_drift": 2.6645352591003757e-15,
+   "density_ratio": 0.3057548895561073,
+   "nA_baseline": 0.009514578163771709,
+   "X_baseline": 0.2096774193548388,
+   "qX_baseline": 3.4666666666666677,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 17.06970243270848,
+   "D_v1_layer": {
+    "medium": 17.06970243270848,
+    "particle": 4.532271884127934,
+    "molecule_c": 8.919832209432752,
+    "molecule_s": 2.8182203400501193,
+    "complex_c": 3.41160879057055,
+    "complex_s": 4.532271780134441,
+    "individual": 0.68232175811411,
+    "population": 15.803229802714156
+   },
+   "D_v1_step": {
+    "0.5": 17.06970243270848,
+    "2.0": 4.27215181017965,
+    "4.0": 4.811670194907639,
+    "8.0": 0.0
+   },
+   "attained": {
+    "quantity": "medium",
+    "u": 0.5
+   },
+   "lost_at": [
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_removal": 46.960241610757784,
+   "D_removal_layer": {
+    "medium": 46.960241610757784,
+    "particle": 6.500158344454405,
+    "molecule_c": 17.946235241108223,
+    "molecule_s": 3.7036486025448614,
+    "complex_c": 4.891781072260401,
+    "complex_s": 6.500158222782941,
+    "individual": 0.9783562144520809,
+    "population": 22.704732990220297
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 3.552713678800501e-14,
+      "particle": 2.8350544705165364e-14,
+      "molecule_c": 2.4208214988489874e-14,
+      "molecule_s": 1.2710269534698027e-14,
+      "complex_c": 1.2961447464406798e-14,
+      "complex_s": 1.701032682309922e-14,
+      "individual": 2.6020852139652055e-15,
+      "population": 22.705936492194535
+     },
+     "MA": {
+      "medium": 17.06970243270851,
+      "particle": 4.532271884127963,
+      "molecule_c": 8.919832209432776,
+      "molecule_s": 2.8182203400501185,
+      "complex_c": 3.4116087905705617,
+      "complex_s": 4.532271780134458,
+      "individual": 0.6823217581141121,
+      "population": 22.77064075949015
+     },
+     "DA": {
+      "medium": 17.069702432708475,
+      "particle": 4.532271884127934,
+      "molecule_c": 8.919832209432752,
+      "molecule_s": 2.8182203400501056,
+      "complex_c": 3.4116087905705488,
+      "complex_s": 4.532271780134441,
+      "individual": 0.6823217581141096,
+      "population": 0.06470426729561396
+     },
+     "Dv1_same_tol": {
+      "medium": 17.06970243270848,
+      "particle": 4.532271884127934,
+      "molecule_c": 8.919832209432752,
+      "molecule_s": 2.8182203400501193,
+      "complex_c": 3.41160879057055,
+      "complex_s": 4.532271780134441,
+      "individual": 0.68232175811411,
+      "population": 15.803229802714156
+     },
+     "Drem_same_tol": {
+      "medium": 46.960241610757784,
+      "particle": 6.500158344454405,
+      "molecule_c": 17.946235241108223,
+      "molecule_s": 3.7036486025448614,
+      "complex_c": 4.891781072260401,
+      "complex_s": 6.500158222782941,
+      "individual": 0.9783562144520809,
+      "population": 22.704732990220297
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": true
+    },
+    "alone10": {
+     "M0": {
+      "medium": 3.552713678800501e-14,
+      "particle": 2.8350544705165364e-14,
+      "molecule_c": 2.4208214988489874e-14,
+      "molecule_s": 1.2710269534698027e-14,
+      "complex_c": 1.2961447464406798e-14,
+      "complex_s": 1.701032682309922e-14,
+      "individual": 1.3010426069826026e-14,
+      "population": 6.942451104438927
+     },
+     "MA": {
+      "medium": 17.06970243270851,
+      "particle": 4.532271884127963,
+      "molecule_c": 8.919832209432776,
+      "molecule_s": 2.8182203400501185,
+      "complex_c": 3.4116087905705617,
+      "complex_s": 4.532271780134458,
+      "individual": 3.4116087905705603,
+      "population": 6.962234750539706
+     },
+     "DA": {
+      "medium": 17.069702432708475,
+      "particle": 4.532271884127934,
+      "molecule_c": 8.919832209432752,
+      "molecule_s": 2.8182203400501056,
+      "complex_c": 3.4116087905705488,
+      "complex_s": 4.532271780134441,
+      "individual": 3.4116087905705474,
+      "population": 0.01978364610077943
+     },
+     "Dv1_same_tol": {
+      "medium": 17.06970243270848,
+      "particle": 4.532271884127934,
+      "molecule_c": 8.919832209432752,
+      "molecule_s": 2.8182203400501193,
+      "complex_c": 3.41160879057055,
+      "complex_s": 4.532271780134441,
+      "individual": 3.4116087905705497,
+      "population": 4.83191478295865
+     },
+     "Drem_same_tol": {
+      "medium": 46.960241610757784,
+      "particle": 6.500158344454405,
+      "molecule_c": 17.946235241108223,
+      "molecule_s": 3.7036486025448614,
+      "complex_c": 4.891781072260401,
+      "complex_s": 6.500158222782941,
+      "individual": 4.891781072260404,
+      "population": 6.942083127825713
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": true
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 4.888511000419558,
+     "particle": 4.7116011654726755,
+     "molecule_c": 4.214425368954218,
+     "molecule_s": 3.1894553573731437,
+     "complex_c": 3.619090469973535,
+     "complex_s": 4.716330002827202,
+     "individual": 3.6190904699735356,
+     "population": 0.08123826999729467
+    },
+    "MA": {
+     "medium": 4.888511000419558,
+     "particle": 4.7116011654726755,
+     "molecule_c": 4.214425368954218,
+     "molecule_s": 3.1894553573731437,
+     "complex_c": 3.619090469973535,
+     "complex_s": 4.716330002827202,
+     "individual": 3.6190904699735356,
+     "population": 2.263504122494726
+    },
+    "lost": {
+     "1.0": true,
+     "0.5": false,
+     "2.0": true,
+     "4.0": true,
+     "8.0": true
+    }
+   },
+   "g_closed": 91.46945837617548,
+   "eps_model": 0.3,
+   "v1_published": {
+    "D": 17.1,
+    "D_removal": 47,
+    "density_ratio": 0.306,
+    "lost_at": [
+     2,
+     4,
+     8
+    ]
+   },
+   "rel_err_D": -0.0017717875609077893,
+   "rel_err_Drem": -0.0008459231753662477
+  },
+  {
+   "receiver": "ecoli",
+   "leak": 0,
+   "baseline_drift": 6.235063576634502e-14,
+   "alone_drift": 7.294129399459981e-14,
+   "density_ratio": 1.0,
+   "nA_baseline": 0.004331306990881459,
+   "X_baseline": 0.595744680851064,
+   "qX_baseline": 7.466666666666668,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 1.5781572402103595e-12,
+   "D_v1_layer": {
+    "medium": 2.8310687127941487e-13,
+    "particle": 3.4060699274117027e-13,
+    "molecule_c": 3.0564232089294807e-13,
+    "molecule_s": 9.140556959838028e-13,
+    "complex_c": 3.0650199170831877e-13,
+    "complex_s": 1.5781572402103595e-12,
+    "individual": 6.140921104957884e-14,
+    "population": 1.2212453270876722e-14
+   },
+   "D_v1_step": {
+    "0.5": 4.3108453915008877e-13,
+    "2.0": 1.5781572402103595e-12,
+    "4.0": 6.443893457191638e-13,
+    "8.0": 6.279812836753888e-13
+   },
+   "attained": {
+    "quantity": "complex_s:AMP",
+    "u": 2.0
+   },
+   "lost_at": [],
+   "D_removal": 2.863952647640728e-13,
+   "D_removal_layer": {
+    "medium": 1.2351231148954864e-13,
+    "particle": 3.1072918636036585e-14,
+    "molecule_c": 2.860691673382272e-14,
+    "molecule_s": 8.546049190092466e-14,
+    "complex_c": 3.065019917083188e-14,
+    "complex_s": 2.863952647640728e-13,
+    "individual": 5.984795992119973e-15,
+    "population": 1.2212453270876722e-14
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 2.6784130469081896e-13,
+      "particle": 2.629246961510788e-14,
+      "molecule_c": 1.9573153554720813e-14,
+      "molecule_s": 2.7867551706823257e-14,
+      "complex_c": 8.757199763094822e-15,
+      "complex_s": 6.235063576634502e-13,
+      "individual": 1.5612511283791232e-15,
+      "population": 1.1102230246251565e-14
+     },
+     "MA": {
+      "medium": 2.720046410331633e-13,
+      "particle": 3.3702165597547374e-13,
+      "molecule_c": 3.011254393033971e-13,
+      "molecule_s": 9.196292063251676e-13,
+      "complex_c": 3.108805915898662e-13,
+      "complex_s": 1.4573342378880164e-12,
+      "individual": 6.218983661376841e-14,
+      "population": 2.220446049250313e-14
+     },
+     "DA": {
+      "medium": 4.163336342344337e-15,
+      "particle": 3.1072918636036586e-13,
+      "molecule_c": 2.815522857486763e-13,
+      "molecule_s": 8.917616546183443e-13,
+      "complex_c": 3.021233918267714e-13,
+      "complex_s": 8.338278802245662e-13,
+      "individual": 6.062858548538928e-14,
+      "population": 1.1102230246251565e-14
+     },
+     "Dv1_same_tol": {
+      "medium": 2.8310687127941487e-13,
+      "particle": 3.4060699274117027e-13,
+      "molecule_c": 3.0564232089294807e-13,
+      "molecule_s": 9.140556959838028e-13,
+      "complex_c": 3.0650199170831877e-13,
+      "complex_s": 1.5781572402103595e-12,
+      "individual": 6.140921104957884e-14,
+      "population": 1.2212453270876722e-14
+     },
+     "Drem_same_tol": {
+      "medium": 1.2351231148954864e-13,
+      "particle": 3.1072918636036585e-14,
+      "molecule_c": 2.860691673382272e-14,
+      "molecule_s": 8.546049190092466e-14,
+      "complex_c": 3.065019917083188e-14,
+      "complex_s": 2.863952647640728e-13,
+      "individual": 5.984795992119973e-15,
+      "population": 1.2212453270876722e-14
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 2.6784130469081896e-13,
+      "particle": 2.629246961510788e-14,
+      "molecule_c": 1.9573153554720813e-14,
+      "molecule_s": 2.7867551706823257e-14,
+      "complex_c": 8.757199763094822e-15,
+      "complex_s": 6.235063576634502e-13,
+      "individual": 7.806255641895616e-15,
+      "population": 1.1102230246251565e-14
+     },
+     "MA": {
+      "medium": 2.720046410331633e-13,
+      "particle": 3.3702165597547374e-13,
+      "molecule_c": 3.011254393033971e-13,
+      "molecule_s": 9.196292063251676e-13,
+      "complex_c": 3.108805915898662e-13,
+      "complex_s": 1.4573342378880164e-12,
+      "individual": 3.10949183068842e-13,
+      "population": 2.220446049250313e-14
+     },
+     "DA": {
+      "medium": 4.163336342344337e-15,
+      "particle": 3.1072918636036586e-13,
+      "molecule_c": 2.815522857486763e-13,
+      "molecule_s": 8.917616546183443e-13,
+      "complex_c": 3.021233918267714e-13,
+      "complex_s": 8.338278802245662e-13,
+      "individual": 3.031429274269464e-13,
+      "population": 1.1102230246251565e-14
+     },
+     "Dv1_same_tol": {
+      "medium": 2.8310687127941487e-13,
+      "particle": 3.4060699274117027e-13,
+      "molecule_c": 3.0564232089294807e-13,
+      "molecule_s": 9.140556959838028e-13,
+      "complex_c": 3.0650199170831877e-13,
+      "complex_s": 1.5781572402103595e-12,
+      "individual": 3.070460552478942e-13,
+      "population": 1.2212453270876722e-14
+     },
+     "Drem_same_tol": {
+      "medium": 1.2351231148954864e-13,
+      "particle": 3.1072918636036585e-14,
+      "molecule_c": 2.860691673382272e-14,
+      "molecule_s": 8.546049190092466e-14,
+      "complex_c": 3.065019917083188e-14,
+      "complex_s": 2.863952647640728e-13,
+      "individual": 2.992397996059986e-14,
+      "population": 1.2212453270876722e-14
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 2.610411886649899e-12,
+     "particle": 2.2435722856248126e-10,
+     "molecule_c": 1.286648777055555e-10,
+     "molecule_s": 3.148996186135419e-10,
+     "complex_c": 2.0599342072733874e-10,
+     "complex_s": 1.2152944397542794e-09,
+     "individual": 2.0599277492094848e-10,
+     "population": 5.773159728050814e-14
+    },
+    "MA": {
+     "medium": 2.610411886649899e-12,
+     "particle": 2.2435722856248126e-10,
+     "molecule_c": 1.286648777055555e-10,
+     "molecule_s": 3.148996186135419e-10,
+     "complex_c": 2.0599342072733874e-10,
+     "complex_s": 1.2152944397542794e-09,
+     "individual": 2.0599277492094848e-10,
+     "population": 5.773159728050814e-14
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": null,
+   "eps_model": 0,
+   "v1_published": {
+    "D": 0,
+    "D_removal": 0,
+    "density_ratio": 1,
+    "lost_at": []
+   },
+   "rel_err_D": 1.5781572402103595e-12,
+   "rel_err_Drem": 2.863952647640728e-13
+  },
+  {
+   "receiver": "ecoli",
+   "leak": 0.001,
+   "baseline_drift": 2.983284007959092e-14,
+   "alone_drift": 7.294129399459981e-14,
+   "density_ratio": 0.9987288323242036,
+   "nA_baseline": 0.004331886591718047,
+   "X_baseline": 0.595623432869843,
+   "qX_baseline": 7.465714285714287,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 1.7410762195857896,
+   "D_v1_layer": {
+    "medium": 0.7878329006360275,
+    "particle": 0.02626930148629001,
+    "molecule_c": 0.11529287769468205,
+    "molecule_s": 0.10470724801013787,
+    "complex_c": 0.044178991370663744,
+    "complex_s": 1.7410762195857896,
+    "individual": 0.008835798274132549,
+    "population": 0.09199339783762235
+   },
+   "D_v1_step": {
+    "0.5": 0.1467892492537358,
+    "2.0": 0.27317977430732676,
+    "4.0": 0.7923859239254315,
+    "8.0": 1.7410762195857896
+   },
+   "attained": {
+    "quantity": "complex_s:AMP",
+    "u": 8.0
+   },
+   "lost_at": [],
+   "D_removal": 0.27044572315178883,
+   "D_removal_layer": {
+    "medium": 0.12496315417349771,
+    "particle": 0.0048697906420162185,
+    "molecule_c": 0.017367060656350332,
+    "molecule_s": 0.013609411195036778,
+    "complex_c": 0.00630337753777851,
+    "complex_s": 0.27044572315178883,
+    "individual": 0.0012606755075559419,
+    "population": 0.0127266922977101
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 1.373900992973631e-13,
+      "particle": 1.314623480755394e-14,
+      "molecule_c": 1.8067526358203826e-14,
+      "molecule_s": 2.043620458500372e-14,
+      "complex_c": 1.0946499703868529e-14,
+      "complex_s": 2.983284007959092e-13,
+      "individual": 2.081668171172164e-15,
+      "population": 0.012727855997089497
+     },
+     "MA": {
+      "medium": 0.7878329006358902,
+      "particle": 0.02626930148628523,
+      "molecule_c": 0.11529287769466398,
+      "molecule_s": 0.10470724801011744,
+      "complex_c": 0.04417899137065498,
+      "complex_s": 1.7410762195855047,
+      "individual": 0.008835798274130988,
+      "population": 0.10472125383469517
+     },
+     "DA": {
+      "medium": 0.7878329006357528,
+      "particle": 0.026269301486272083,
+      "molecule_c": 0.11529287769464591,
+      "molecule_s": 0.104707248010097,
+      "complex_c": 0.04417899137064403,
+      "complex_s": 1.7410762195852063,
+      "individual": 0.008835798274128906,
+      "population": 0.09199339783760568
+     },
+     "Dv1_same_tol": {
+      "medium": 0.7878329006360275,
+      "particle": 0.02626930148629001,
+      "molecule_c": 0.11529287769468205,
+      "molecule_s": 0.10470724801013787,
+      "complex_c": 0.044178991370663744,
+      "complex_s": 1.7410762195857896,
+      "individual": 0.008835798274132549,
+      "population": 0.09199339783762235
+     },
+     "Drem_same_tol": {
+      "medium": 0.12496315417349771,
+      "particle": 0.0048697906420162185,
+      "molecule_c": 0.017367060656350332,
+      "molecule_s": 0.013609411195036778,
+      "complex_c": 0.00630337753777851,
+      "complex_s": 0.27044572315178883,
+      "individual": 0.0012606755075559419,
+      "population": 0.0127266922977101
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 1.373900992973631e-13,
+      "particle": 1.314623480755394e-14,
+      "molecule_c": 1.8067526358203826e-14,
+      "molecule_s": 2.043620458500372e-14,
+      "complex_c": 1.0946499703868529e-14,
+      "complex_s": 2.983284007959092e-13,
+      "individual": 1.040834085586082e-14,
+      "population": 0.012711676757963808
+     },
+     "MA": {
+      "medium": 0.7878329006358902,
+      "particle": 0.02626930148628523,
+      "molecule_c": 0.11529287769466398,
+      "molecule_s": 0.10470724801011744,
+      "complex_c": 0.04417899137065498,
+      "complex_s": 1.7410762195855047,
+      "individual": 0.04417899137065493,
+      "population": 0.10458813556185165
+     },
+     "DA": {
+      "medium": 0.7878329006357528,
+      "particle": 0.026269301486272083,
+      "molecule_c": 0.11529287769464591,
+      "molecule_s": 0.104707248010097,
+      "complex_c": 0.04417899137064403,
+      "complex_s": 1.7410762195852063,
+      "individual": 0.04417899137064452,
+      "population": 0.09187645880388784
+     },
+     "Dv1_same_tol": {
+      "medium": 0.7878329006360275,
+      "particle": 0.02626930148629001,
+      "molecule_c": 0.11529287769468205,
+      "molecule_s": 0.10470724801013787,
+      "complex_c": 0.044178991370663744,
+      "complex_s": 1.7410762195857896,
+      "individual": 0.04417899137066274,
+      "population": 0.09187645880390449
+     },
+     "Drem_same_tol": {
+      "medium": 0.12496315417349771,
+      "particle": 0.0048697906420162185,
+      "molecule_c": 0.017367060656350332,
+      "molecule_s": 0.013609411195036778,
+      "complex_c": 0.00630337753777851,
+      "complex_s": 0.27044572315178883,
+      "individual": 0.006303377537779709,
+      "population": 0.012710514537841444
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 0.19472546408541844,
+     "particle": 0.007263070156340146,
+     "molecule_c": 0.027492823682411252,
+     "molecule_s": 0.022616258295435305,
+     "complex_c": 0.010153862860417836,
+     "complex_s": 0.42449600309724445,
+     "individual": 0.010153862860417803,
+     "population": 0.01375290444169841
+    },
+    "MA": {
+     "medium": 1.4129646830986244,
+     "particle": 0.038668171834454756,
+     "molecule_c": 0.2176031352426946,
+     "molecule_s": 0.2226033256293207,
+     "complex_c": 0.08739985903767113,
+     "complex_s": 3.1676715738756016,
+     "individual": 0.08739985903767084,
+     "population": 0.10966411888177596
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": 269.7258669291638,
+   "eps_model": 0.001,
+   "v1_published": {
+    "D": 1.74,
+    "D_removal": 0.27,
+    "density_ratio": 0.999,
+    "lost_at": []
+   },
+   "rel_err_D": 0.000618517003327268,
+   "rel_err_Drem": 0.0016508264881067714
+  },
+  {
+   "receiver": "ecoli",
+   "leak": 0.01,
+   "baseline_drift": 6.533391977430412e-14,
+   "alone_drift": 7.294129399459981e-14,
+   "density_ratio": 0.9872729969824233,
+   "nA_baseline": 0.0043371094761401885,
+   "X_baseline": 0.5945330296127564,
+   "qX_baseline": 7.457142857142858,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 7.876857928039437,
+   "D_v1_layer": {
+    "medium": 3.4470053055104,
+    "particle": 0.12804280532065113,
+    "molecule_c": 0.8078854928161575,
+    "molecule_s": 1.371867791444451,
+    "complex_c": 0.41802701704406403,
+    "complex_s": 7.876857928039437,
+    "individual": 0.08360540340881266,
+    "population": 0.9029914265283081
+   },
+   "D_v1_step": {
+    "0.5": 1.4393066496574274,
+    "2.0": 2.2349752082328114,
+    "4.0": 5.214111541767458,
+    "8.0": 7.876857928039437
+   },
+   "attained": {
+    "quantity": "complex_s:AMP",
+    "u": 8.0
+   },
+   "lost_at": [],
+   "D_removal": 2.799729428840206,
+   "D_removal_layer": {
+    "medium": 1.328035462273752,
+    "particle": 0.05768771805640795,
+    "molecule_c": 0.17650846617302837,
+    "molecule_s": 0.11800184534188426,
+    "complex_c": 0.06066587536395403,
+    "complex_s": 2.799729428840206,
+    "individual": 0.012133175072791158,
+    "population": 0.12889888803868177
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 2.7061686225238186e-13,
+      "particle": 2.748758187034006e-14,
+      "molecule_c": 1.8067526358203826e-14,
+      "molecule_s": 4.458808273091721e-14,
+      "complex_c": 8.757199763094822e-15,
+      "complex_s": 6.533391977430411e-13,
+      "individual": 1.5612511283791232e-15,
+      "population": 0.12891067674773302
+     },
+     "MA": {
+      "medium": 3.447005305510329,
+      "particle": 0.1280428053206559,
+      "molecule_c": 0.8078854928161514,
+      "molecule_s": 1.3718677914444437,
+      "complex_c": 0.41802701704406187,
+      "complex_s": 7.876857928039279,
+      "individual": 0.0836054034088124,
+      "population": 1.0319021032760118
+     },
+     "DA": {
+      "medium": 3.4470053055100585,
+      "particle": 0.12804280532062842,
+      "molecule_c": 0.8078854928161333,
+      "molecule_s": 1.371867791444399,
+      "complex_c": 0.4180270170440531,
+      "complex_s": 7.876857928038626,
+      "individual": 0.08360540340881084,
+      "population": 0.9029914265282788
+     },
+     "Dv1_same_tol": {
+      "medium": 3.4470053055104,
+      "particle": 0.12804280532065113,
+      "molecule_c": 0.8078854928161575,
+      "molecule_s": 1.371867791444451,
+      "complex_c": 0.41802701704406403,
+      "complex_s": 7.876857928039437,
+      "individual": 0.08360540340881266,
+      "population": 0.9029914265283081
+     },
+     "Drem_same_tol": {
+      "medium": 1.328035462273752,
+      "particle": 0.05768771805640795,
+      "molecule_c": 0.17650846617302837,
+      "molecule_s": 0.11800184534188426,
+      "complex_c": 0.06066587536395403,
+      "complex_s": 2.799729428840206,
+      "individual": 0.012133175072791158,
+      "population": 0.12889888803868177
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 2.7061686225238186e-13,
+      "particle": 2.748758187034006e-14,
+      "molecule_c": 1.8067526358203826e-14,
+      "molecule_s": 4.458808273091721e-14,
+      "complex_c": 8.757199763094822e-15,
+      "complex_s": 6.533391977430411e-13,
+      "individual": 7.806255641895616e-15,
+      "population": 0.12727003017576677
+     },
+     "MA": {
+      "medium": 3.447005305510329,
+      "particle": 0.1280428053206559,
+      "molecule_c": 0.8078854928161514,
+      "molecule_s": 1.3718677914444437,
+      "complex_c": 0.41802701704406187,
+      "complex_s": 7.876857928039279,
+      "individual": 0.418027017044062,
+      "population": 1.0187690820937745
+     },
+     "DA": {
+      "medium": 3.4470053055100585,
+      "particle": 0.12804280532062842,
+      "molecule_c": 0.8078854928161333,
+      "molecule_s": 1.371867791444399,
+      "complex_c": 0.4180270170440531,
+      "complex_s": 7.876857928038626,
+      "individual": 0.41802701704405415,
+      "population": 0.8914990519180077
+     },
+     "Dv1_same_tol": {
+      "medium": 3.4470053055104,
+      "particle": 0.12804280532065113,
+      "molecule_c": 0.8078854928161575,
+      "molecule_s": 1.371867791444451,
+      "complex_c": 0.41802701704406403,
+      "complex_s": 7.876857928039437,
+      "individual": 0.41802701704406325,
+      "population": 0.8914990519180366
+     },
+     "Drem_same_tol": {
+      "medium": 1.328035462273752,
+      "particle": 0.05768771805640795,
+      "molecule_c": 0.17650846617302837,
+      "molecule_s": 0.11800184534188426,
+      "complex_c": 0.06066587536395403,
+      "complex_s": 2.799729428840206,
+      "individual": 0.06066587536395578,
+      "population": 0.1272583915016512
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 1.569340009997534,
+     "particle": 0.039939107096678216,
+     "molecule_c": 0.24551656373945846,
+     "molecule_s": 0.25944289835811823,
+     "complex_c": 0.09993994295890432,
+     "complex_s": 3.530557019526882,
+     "individual": 0.09993994295890374,
+     "population": 0.13147034355890486
+    },
+    "MA": {
+     "medium": 4.415601546065079,
+     "particle": 0.6960223889708608,
+     "molecule_c": 1.6907236876704133,
+     "molecule_s": 3.3444822893359865,
+     "complex_c": 1.0168081580209982,
+     "complex_s": 9.394166639667466,
+     "individual": 1.0168081580209984,
+     "population": 1.037959215800185
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": 271.9637740100384,
+   "eps_model": 0.01,
+   "v1_published": {
+    "D": 7.88,
+    "D_removal": 2.8,
+    "density_ratio": 0.987,
+    "lost_at": []
+   },
+   "rel_err_D": -0.00039874009651819087,
+   "rel_err_Drem": -9.663255706915397e-05
+  },
+  {
+   "receiver": "ecoli",
+   "leak": 0.1,
+   "baseline_drift": 4.8030872528141384e-14,
+   "alone_drift": 7.294129399459981e-14,
+   "density_ratio": 0.8711782806418015,
+   "nA_baseline": 0.00438998795701942,
+   "X_baseline": 0.5837104072398193,
+   "qX_baseline": 7.371428571428573,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 10.516695213526503,
+   "D_v1_layer": {
+    "medium": 5.890191485752097,
+    "particle": 3.2311306135741336,
+    "molecule_c": 4.974440853701877,
+    "molecule_s": 7.6649101000315225,
+    "complex_c": 3.4267218982086343,
+    "complex_s": 10.516695213526503,
+    "individual": 0.6853443796417269,
+    "population": 6.7374820874199735
+   },
+   "D_v1_step": {
+    "0.5": 10.516695213526503,
+    "2.0": 7.722070378373895,
+    "4.0": 9.724306482693878,
+    "8.0": 9.962321373409958
+   },
+   "attained": {
+    "quantity": "complex_s:AMP",
+    "u": 0.5
+   },
+   "lost_at": [],
+   "D_removal": 29.756550571735836,
+   "D_removal_layer": {
+    "medium": 17.661708474092038,
+    "particle": 0.8903017413438976,
+    "molecule_c": 2.067195769811012,
+    "molecule_s": 0.6053764832032713,
+    "complex_c": 0.5357743786662733,
+    "complex_s": 29.756550571735836,
+    "individual": 0.10715487573325455,
+    "population": 1.478571068573966
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 1.8457457784393225e-13,
+      "particle": 2.390224510464353e-14,
+      "molecule_c": 9.033763179101913e-15,
+      "molecule_s": 5.387726663319163e-14,
+      "complex_c": 1.3135799644642234e-14,
+      "complex_s": 4.803087252814137e-13,
+      "individual": 2.6020852139652055e-15,
+      "population": 1.478706737997358
+     },
+     "MA": {
+      "medium": 5.890191485752061,
+      "particle": 3.2311306135741344,
+      "molecule_c": 4.974440853701873,
+      "molecule_s": 7.664910100031519,
+      "complex_c": 3.4267218982086343,
+      "complex_s": 10.516695213526628,
+      "individual": 0.6853443796417269,
+      "population": 8.216188825417294
+     },
+     "DA": {
+      "medium": 5.890191485751877,
+      "particle": 3.2311306135741105,
+      "molecule_c": 4.974440853701864,
+      "molecule_s": 7.664910100031465,
+      "complex_c": 3.426721898208621,
+      "complex_s": 10.516695213526148,
+      "individual": 0.6853443796417243,
+      "population": 6.737482087419936
+     },
+     "Dv1_same_tol": {
+      "medium": 5.890191485752097,
+      "particle": 3.2311306135741336,
+      "molecule_c": 4.974440853701877,
+      "molecule_s": 7.6649101000315225,
+      "complex_c": 3.4267218982086343,
+      "complex_s": 10.516695213526503,
+      "individual": 0.6853443796417269,
+      "population": 6.7374820874199735
+     },
+     "Drem_same_tol": {
+      "medium": 17.661708474092038,
+      "particle": 0.8903017413438976,
+      "molecule_c": 2.067195769811012,
+      "molecule_s": 0.6053764832032713,
+      "complex_c": 0.5357743786662733,
+      "complex_s": 29.756550571735836,
+      "individual": 0.10715487573325455,
+      "population": 1.478571068573966
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 1.8457457784393225e-13,
+      "particle": 2.390224510464353e-14,
+      "molecule_c": 9.033763179101913e-15,
+      "molecule_s": 5.387726663319163e-14,
+      "complex_c": 1.3135799644642234e-14,
+      "complex_s": 4.803087252814137e-13,
+      "individual": 1.3010426069826026e-14,
+      "population": 1.2882171935819853
+     },
+     "MA": {
+      "medium": 5.890191485752061,
+      "particle": 3.2311306135741344,
+      "molecule_c": 4.974440853701873,
+      "molecule_s": 7.664910100031519,
+      "complex_c": 3.4267218982086343,
+      "complex_s": 10.516695213526628,
+      "individual": 3.4267218982086343,
+      "population": 7.1577652543554215
+     },
+     "DA": {
+      "medium": 5.890191485751877,
+      "particle": 3.2311306135741105,
+      "molecule_c": 4.974440853701864,
+      "molecule_s": 7.664910100031465,
+      "complex_c": 3.426721898208621,
+      "complex_s": 10.516695213526148,
+      "individual": 3.4267218982086214,
+      "population": 5.869548060773436
+     },
+     "Dv1_same_tol": {
+      "medium": 5.890191485752097,
+      "particle": 3.2311306135741336,
+      "molecule_c": 4.974440853701877,
+      "molecule_s": 7.6649101000315225,
+      "complex_c": 3.4267218982086343,
+      "complex_s": 10.516695213526503,
+      "individual": 3.4267218982086343,
+      "population": 5.869548060773468
+     },
+     "Drem_same_tol": {
+      "medium": 17.661708474092038,
+      "particle": 0.8903017413438976,
+      "molecule_c": 2.067195769811012,
+      "molecule_s": 0.6053764832032713,
+      "complex_c": 0.5357743786662733,
+      "complex_s": 29.756550571735836,
+      "individual": 0.5357743786662728,
+      "population": 1.2880990013269789
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 4.394958304263803,
+     "particle": 0.6768477117443712,
+     "molecule_c": 1.6632023164808722,
+     "molecule_s": 3.2883744698577315,
+     "complex_c": 0.9976910690627705,
+     "complex_s": 9.373436463490943,
+     "individual": 0.9976910690627709,
+     "population": 1.2514906180689023
+    },
+    "MA": {
+     "medium": 6.13301226302393,
+     "particle": 3.9905612121524654,
+     "molecule_c": 5.8107832583686285,
+     "molecule_s": 8.267790760282457,
+     "complex_c": 4.130953843325142,
+     "complex_s": 9.974731063109745,
+     "individual": 4.130953843325143,
+     "population": 4.347589921828307
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": true
+    }
+   },
+   "g_closed": 296.76823326687827,
+   "eps_model": 0.1,
+   "v1_published": {
+    "D": 10.5,
+    "D_removal": 29.8,
+    "density_ratio": 0.871,
+    "lost_at": []
+   },
+   "rel_err_D": 0.0015900203358574228,
+   "rel_err_Drem": -0.001458034505508854
+  },
+  {
+   "receiver": "ecoli",
+   "leak": 0.3,
+   "baseline_drift": 4.952251453212093e-14,
+   "alone_drift": 7.294129399459981e-14,
+   "density_ratio": 0.6028029656895846,
+   "nA_baseline": 0.0045118949554825965,
+   "X_baseline": 0.5601783060921249,
+   "qX_baseline": 7.180952380952382,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 17.92907048695281,
+   "D_v1_layer": {
+    "medium": 9.764536274544103,
+    "particle": 3.8275842550617507,
+    "molecule_c": 5.638650921058404,
+    "molecule_s": 8.153761551413277,
+    "complex_c": 3.9800467313932777,
+    "complex_s": 17.92907048695281,
+    "individual": 0.7960093462786553,
+    "population": 8.579029021782919
+   },
+   "D_v1_step": {
+    "0.5": 17.92907048695281,
+    "2.0": 9.302333810930069,
+    "4.0": 9.972630249631393,
+    "8.0": 0.0
+   },
+   "attained": {
+    "quantity": "complex_s:AMP",
+    "u": 0.5
+   },
+   "lost_at": [
+    8.0
+   ],
+   "D_removal": 72.30024022379106,
+   "D_removal_layer": {
+    "medium": 72.30024022379106,
+    "particle": 2.6207621954867015,
+    "molecule_c": 8.166857143172093,
+    "molecule_s": 2.207346225909807,
+    "complex_c": 1.5676692356948048,
+    "complex_s": 70.64226396395446,
+    "individual": 0.3135338471389607,
+    "population": 6.588546458984305
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 1.9151347174783948e-13,
+      "particle": 2.987780638080441e-14,
+      "molecule_c": 7.528135982584927e-15,
+      "molecule_s": 6.316645053546605e-14,
+      "complex_c": 8.757199763094822e-15,
+      "complex_s": 4.952251453212092e-13,
+      "individual": 1.5612511283791232e-15,
+      "population": 6.589168549561494
+     },
+     "MA": {
+      "medium": 9.764536274544149,
+      "particle": 3.8275842550617516,
+      "molecule_c": 5.638650921058404,
+      "molecule_s": 8.153761551413275,
+      "complex_c": 3.9800467313932755,
+      "complex_s": 17.92907048695291,
+      "individual": 0.796009346278655,
+      "population": 15.168197571344413
+     },
+     "DA": {
+      "medium": 9.764536274543957,
+      "particle": 3.827584255061722,
+      "molecule_c": 5.638650921058397,
+      "molecule_s": 8.153761551413211,
+      "complex_c": 3.9800467313932666,
+      "complex_s": 17.929070486952416,
+      "individual": 0.7960093462786535,
+      "population": 8.579029021782919
+     },
+     "Dv1_same_tol": {
+      "medium": 9.764536274544103,
+      "particle": 3.8275842550617507,
+      "molecule_c": 5.638650921058404,
+      "molecule_s": 8.153761551413277,
+      "complex_c": 3.9800467313932777,
+      "complex_s": 17.92907048695281,
+      "individual": 0.7960093462786553,
+      "population": 8.579029021782919
+     },
+     "Drem_same_tol": {
+      "medium": 72.30024022379106,
+      "particle": 2.6207621954867015,
+      "molecule_c": 8.166857143172093,
+      "molecule_s": 2.207346225909807,
+      "complex_c": 1.5676692356948048,
+      "complex_s": 70.64226396395446,
+      "individual": 0.3135338471389607,
+      "population": 6.588546458984305
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": true
+    },
+    "alone10": {
+     "M0": {
+      "medium": 1.9151347174783948e-13,
+      "particle": 2.987780638080441e-14,
+      "molecule_c": 7.528135982584927e-15,
+      "molecule_s": 6.316645053546605e-14,
+      "complex_c": 8.757199763094822e-15,
+      "complex_s": 4.952251453212092e-13,
+      "individual": 7.806255641895616e-15,
+      "population": 3.9719703431042075
+     },
+     "MA": {
+      "medium": 9.764536274544149,
+      "particle": 3.8275842550617516,
+      "molecule_c": 5.638650921058404,
+      "molecule_s": 8.153761551413275,
+      "complex_c": 3.9800467313932755,
+      "complex_s": 17.92907048695291,
+      "individual": 3.980046731393275,
+      "population": 9.143434480171967
+     },
+     "DA": {
+      "medium": 9.764536274543957,
+      "particle": 3.827584255061722,
+      "molecule_c": 5.638650921058397,
+      "molecule_s": 8.153761551413211,
+      "complex_c": 3.9800467313932666,
+      "complex_s": 17.929070486952416,
+      "individual": 3.980046731393267,
+      "population": 5.17146413706776
+     },
+     "Dv1_same_tol": {
+      "medium": 9.764536274544103,
+      "particle": 3.8275842550617507,
+      "molecule_c": 5.638650921058404,
+      "molecule_s": 8.153761551413277,
+      "complex_c": 3.9800467313932777,
+      "complex_s": 17.92907048695281,
+      "individual": 3.9800467313932764,
+      "population": 5.171464137067759
+     },
+     "Drem_same_tol": {
+      "medium": 72.30024022379106,
+      "particle": 2.6207621954867015,
+      "molecule_c": 8.166857143172093,
+      "molecule_s": 2.207346225909807,
+      "complex_c": 1.5676692356948048,
+      "complex_s": 70.64226396395446,
+      "individual": 1.5676692356948037,
+      "population": 3.9715953450593497
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": true
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 5.519866773066946,
+     "particle": 2.3204284607775802,
+     "molecule_c": 3.8709460750402416,
+     "molecule_s": 6.635403418285287,
+     "complex_c": 2.5758074753534976,
+     "complex_s": 9.927833781808575,
+     "individual": 2.575807475353498,
+     "population": 3.3615738527518055
+    },
+    "MA": {
+     "medium": 6.360367136795743,
+     "particle": 4.8358682864845814,
+     "molecule_c": 6.640866561705858,
+     "molecule_s": 8.75566819409138,
+     "complex_c": 4.912377039275158,
+     "complex_s": 9.982871993101616,
+     "individual": 4.912377039275158,
+     "population": 3.3615738527518055
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": true,
+     "4.0": true,
+     "8.0": true
+    }
+   },
+   "g_closed": 374.9553227412532,
+   "eps_model": 0.3,
+   "v1_published": {
+    "D": 17.9,
+    "D_removal": 72.3,
+    "density_ratio": 0.603,
+    "lost_at": [
+     8
+    ]
+   },
+   "rel_err_D": 0.0016240495504364905,
+   "rel_err_Drem": 3.3225973867789804e-06
+  },
+  {
+   "receiver": "lactis",
+   "leak": 0,
+   "baseline_drift": 2.5105843330190206e-14,
+   "alone_drift": 2.5105843330190206e-14,
+   "density_ratio": 1.0,
+   "nA_baseline": 0.004331306990881459,
+   "X_baseline": 0.595744680851064,
+   "qX_baseline": 7.466666666666668,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 5.802765675374151e-14,
+   "D_v1_layer": {
+    "medium": 5.802765675374151e-14,
+    "particle": 1.0096518362351525e-14,
+    "molecule_c": 1.5611707567427092e-14,
+    "molecule_s": 2.8293388358038473e-14,
+    "complex_c": 8.619689226820991e-15,
+    "complex_s": 1.4178544235433882e-14,
+    "individual": 1.5612511283791232e-15,
+    "population": 1.3322676295501878e-14
+   },
+   "D_v1_step": {
+    "0.5": 5.802765675374151e-14,
+    "2.0": 3.434289889507151e-14,
+    "4.0": 2.842170943040401e-14,
+    "8.0": 4.026408835973901e-14
+   },
+   "attained": {
+    "quantity": "medium",
+    "u": 0.5
+   },
+   "lost_at": [],
+   "D_removal": 8.763360407707903e-14,
+   "D_removal_layer": {
+    "medium": 8.763360407707903e-14,
+    "particle": 6.731012241567683e-15,
+    "molecule_c": 9.757317229641934e-15,
+    "molecule_s": 1.2125737867730774e-14,
+    "complex_c": 6.8957513814567924e-15,
+    "complex_s": 1.9495498323721585e-14,
+    "individual": 1.3010426069826028e-15,
+    "population": 1.7763568394002505e-14
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 2.510584333019021e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 3.902926891856773e-15,
+      "molecule_s": 9.431129452679491e-15,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 8.861590147146176e-15,
+      "individual": 1.3010426069826028e-15,
+      "population": 2.1094237467877974e-14
+     },
+     "MA": {
+      "medium": 2.7000623958883807e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 1.7563171013355478e-14,
+      "molecule_s": 3.368260518814104e-14,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 1.9495498323721585e-14,
+      "individual": 1.3010426069826028e-15,
+      "population": 2.3314683517128287e-14
+     },
+     "DA": {
+      "medium": 1.8947806286935988e-14,
+      "particle": 0.0,
+      "molecule_c": 1.3660244121498705e-14,
+      "molecule_s": 2.425147573546155e-14,
+      "complex_c": 0.0,
+      "complex_s": 1.063390817657541e-14,
+      "individual": 0.0,
+      "population": 2.220446049250313e-15
+     },
+     "Dv1_same_tol": {
+      "medium": 5.802765675374151e-14,
+      "particle": 1.0096518362351525e-14,
+      "molecule_c": 1.5611707567427092e-14,
+      "molecule_s": 2.8293388358038473e-14,
+      "complex_c": 8.619689226820991e-15,
+      "complex_s": 1.4178544235433882e-14,
+      "individual": 1.5612511283791232e-15,
+      "population": 1.3322676295501878e-14
+     },
+     "Drem_same_tol": {
+      "medium": 8.763360407707903e-14,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 9.757317229641934e-15,
+      "molecule_s": 1.2125737867730774e-14,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 1.9495498323721585e-14,
+      "individual": 1.3010426069826028e-15,
+      "population": 1.7763568394002505e-14
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 2.510584333019021e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 3.902926891856773e-15,
+      "molecule_s": 9.431129452679491e-15,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 8.861590147146176e-15,
+      "individual": 6.505213034913013e-15,
+      "population": 2.1094237467877974e-14
+     },
+     "MA": {
+      "medium": 2.7000623958883807e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 1.7563171013355478e-14,
+      "molecule_s": 3.368260518814104e-14,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 1.9495498323721585e-14,
+      "individual": 6.505213034913013e-15,
+      "population": 2.3314683517128287e-14
+     },
+     "DA": {
+      "medium": 1.8947806286935988e-14,
+      "particle": 0.0,
+      "molecule_c": 1.3660244121498705e-14,
+      "molecule_s": 2.425147573546155e-14,
+      "complex_c": 0.0,
+      "complex_s": 1.063390817657541e-14,
+      "individual": 0.0,
+      "population": 2.220446049250313e-15
+     },
+     "Dv1_same_tol": {
+      "medium": 5.802765675374151e-14,
+      "particle": 1.0096518362351525e-14,
+      "molecule_c": 1.5611707567427092e-14,
+      "molecule_s": 2.8293388358038473e-14,
+      "complex_c": 8.619689226820991e-15,
+      "complex_s": 1.4178544235433882e-14,
+      "individual": 7.806255641895616e-15,
+      "population": 1.3322676295501878e-14
+     },
+     "Drem_same_tol": {
+      "medium": 8.763360407707903e-14,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 9.757317229641934e-15,
+      "molecule_s": 1.2125737867730774e-14,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 1.9495498323721585e-14,
+      "individual": 6.505213034913013e-15,
+      "population": 1.7763568394002505e-14
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 1.7645144604709154e-13,
+     "particle": 1.1779271422743445e-14,
+     "molecule_c": 1.9514634459283868e-14,
+     "molecule_s": 1.4820346282782058e-14,
+     "complex_c": 1.2067564917549387e-14,
+     "complex_s": 4.076331467687241e-14,
+     "individual": 1.1709383462843424e-14,
+     "population": 5.551115123125783e-15
+    },
+    "MA": {
+     "medium": 1.8000415972589204e-13,
+     "particle": 1.5144777543527288e-14,
+     "molecule_c": 2.92719516889258e-14,
+     "molecule_s": 3.368260518814104e-14,
+     "complex_c": 1.7239378453641982e-14,
+     "complex_s": 4.076331467687241e-14,
+     "individual": 1.6913553890773834e-14,
+     "population": 7.771561172376096e-15
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": null,
+   "eps_model": 0,
+   "v1_published": {
+    "D": 0,
+    "D_removal": 0,
+    "density_ratio": 1,
+    "lost_at": []
+   },
+   "rel_err_D": 5.802765675374151e-14,
+   "rel_err_Drem": 8.763360407707903e-14
+  },
+  {
+   "receiver": "lactis",
+   "leak": 0.001,
+   "baseline_drift": 3.292181342355131e-14,
+   "alone_drift": 2.5105843330190206e-14,
+   "density_ratio": 0.9997450633785998,
+   "nA_baseline": 0.004343114273305342,
+   "X_baseline": 0.5932842213465823,
+   "qX_baseline": 7.44731182795699,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 0.11031770649548751,
+   "D_v1_layer": {
+    "medium": 0.11031770649548751,
+    "particle": 0.0005362772804526664,
+    "molecule_c": 0.00032049570252388505,
+    "molecule_s": 0.0006156109963976101,
+    "complex_c": 0.000547506262623523,
+    "complex_s": 0.0005594851036590165,
+    "individual": 0.00010950125252503682,
+    "population": 0.004776794650999414
+   },
+   "D_v1_step": {
+    "0.5": 0.008412364831767624,
+    "2.0": 0.015629264909190255,
+    "4.0": 0.0469244436100098,
+    "8.0": 0.11031770649548751
+   },
+   "attained": {
+    "quantity": "medium",
+    "u": 8.0
+   },
+   "lost_at": [],
+   "D_removal": 0.014991235716421395,
+   "D_removal_layer": {
+    "medium": 0.014991235716421395,
+    "particle": 7.196959907187373e-05,
+    "molecule_c": 4.301152898368915e-05,
+    "molecule_s": 8.261770584171063e-05,
+    "complex_c": 7.347656861017712e-05,
+    "complex_s": 7.508417524970498e-05,
+    "individual": 1.4695313721880375e-05,
+    "population": 0.0006425831857375641
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 3.292181342355131e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 3.902926891856773e-15,
+      "molecule_s": 9.431129452679491e-15,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 8.861590147146176e-15,
+      "individual": 1.3010426069826028e-15,
+      "population": 0.0025500163065769453
+     },
+     "MA": {
+      "medium": 0.11031770649534067,
+      "particle": 0.0005362772804577147,
+      "molecule_c": 0.00032049570251998214,
+      "molecule_s": 0.0006156109963881789,
+      "complex_c": 0.0005475062626286948,
+      "complex_s": 0.000559485103650155,
+      "individual": 0.00010950125252581744,
+      "population": 0.007326810957576359
+     },
+     "DA": {
+      "medium": 0.11031770649501145,
+      "particle": 0.0005362772804509837,
+      "molecule_c": 0.00032049570251607923,
+      "molecule_s": 0.0006156109963787478,
+      "complex_c": 0.0005475062626217991,
+      "complex_s": 0.0005594851036412933,
+      "individual": 0.0001095012525245164,
+      "population": 0.004776794650999413
+     },
+     "Dv1_same_tol": {
+      "medium": 0.11031770649548751,
+      "particle": 0.0005362772804526664,
+      "molecule_c": 0.00032049570252388505,
+      "molecule_s": 0.0006156109963976101,
+      "complex_c": 0.000547506262623523,
+      "complex_s": 0.0005594851036590165,
+      "individual": 0.00010950125252503682,
+      "population": 0.004776794650999414
+     },
+     "Drem_same_tol": {
+      "medium": 0.014991235716421395,
+      "particle": 7.196959907187373e-05,
+      "molecule_c": 4.301152898368915e-05,
+      "molecule_s": 8.261770584171063e-05,
+      "complex_c": 7.347656861017712e-05,
+      "complex_s": 7.508417524970498e-05,
+      "individual": 1.4695313721880375e-05,
+      "population": 0.0006425831857375641
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 3.292181342355131e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 3.902926891856773e-15,
+      "molecule_s": 9.431129452679491e-15,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 8.861590147146176e-15,
+      "individual": 6.505213034913013e-15,
+      "population": 0.0025493662140352313
+     },
+     "MA": {
+      "medium": 0.11031770649534067,
+      "particle": 0.0005362772804577147,
+      "molecule_c": 0.00032049570251998214,
+      "molecule_s": 0.0006156109963881789,
+      "complex_c": 0.0005475062626286948,
+      "complex_s": 0.000559485103650155,
+      "individual": 0.0005475062626290871,
+      "population": 0.007324943085145197
+     },
+     "DA": {
+      "medium": 0.11031770649501145,
+      "particle": 0.0005362772804509837,
+      "molecule_c": 0.00032049570251607923,
+      "molecule_s": 0.0006156109963787478,
+      "complex_c": 0.0005475062626217991,
+      "complex_s": 0.0005594851036412933,
+      "individual": 0.0005475062626225819,
+      "population": 0.0047755768711099655
+     },
+     "Dv1_same_tol": {
+      "medium": 0.11031770649548751,
+      "particle": 0.0005362772804526664,
+      "molecule_c": 0.00032049570252388505,
+      "molecule_s": 0.0006156109963976101,
+      "complex_c": 0.000547506262623523,
+      "complex_s": 0.0005594851036590165,
+      "individual": 0.000547506262625184,
+      "population": 0.0047755768711099655
+     },
+     "Drem_same_tol": {
+      "medium": 0.014991235716421395,
+      "particle": 7.196959907187373e-05,
+      "molecule_c": 4.301152898368915e-05,
+      "molecule_s": 8.261770584171063e-05,
+      "complex_c": 7.347656861017712e-05,
+      "complex_s": 7.508417524970498e-05,
+      "individual": 7.347656860940187e-05,
+      "population": 0.0006424193677512235
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 0.017934275774344144,
+     "particle": 8.638062579559271e-05,
+     "molecule_c": 5.1623965321285347e-05,
+     "molecule_s": 9.916046317532435e-05,
+     "complex_c": 8.8189342712947e-05,
+     "complex_s": 9.011884659211262e-05,
+     "individual": 8.81893427126001e-05,
+     "population": 0.0006976076935560904
+    },
+    "MA": {
+     "medium": 0.15260602202843523,
+     "particle": 0.0007450143148361067,
+     "molecule_c": 0.0004452423185265767,
+     "molecule_s": 0.0008552226256935661,
+     "complex_c": 0.0007606139363325691,
+     "complex_s": 0.0007772552751848231,
+     "individual": 0.0007606139363334504,
+     "population": 0.005970845765390642
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": 14.989511801522367,
+   "eps_model": 0.001,
+   "v1_published": {
+    "D": 0.11,
+    "D_removal": 0.015,
+    "density_ratio": 1,
+    "lost_at": []
+   },
+   "rel_err_D": 0.0028882408680683813,
+   "rel_err_Drem": -0.0005842855719069284
+  },
+  {
+   "receiver": "lactis",
+   "leak": 0.01,
+   "baseline_drift": 2.6408505012417058e-14,
+   "alone_drift": 2.5105843330190206e-14,
+   "density_ratio": 0.9973866422961389,
+   "nA_baseline": 0.004452130526619566,
+   "X_baseline": 0.5714768502872594,
+   "qX_baseline": 7.273118279569894,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 1.349107675114882,
+   "D_v1_layer": {
+    "medium": 1.349107675114882,
+    "particle": 0.007490379278311944,
+    "molecule_c": 0.004476129190643261,
+    "molecule_s": 0.00859686193808712,
+    "complex_c": 0.007647200340153884,
+    "complex_s": 0.007814489860860195,
+    "individual": 0.0015294400680307377,
+    "population": 0.06498092817047084
+   },
+   "D_v1_step": {
+    "0.5": 0.08652867997750373,
+    "2.0": 0.16692617989820965,
+    "4.0": 0.5234632942988794,
+    "8.0": 1.349107675114882
+   },
+   "attained": {
+    "quantity": "medium",
+    "u": 8.0
+   },
+   "lost_at": [],
+   "D_removal": 0.15386018957106865,
+   "D_removal_layer": {
+    "medium": 0.15386018957106865,
+    "particle": 0.0007286112233639536,
+    "molecule_c": 0.0004354465679171367,
+    "molecule_s": 0.0008364260308047162,
+    "complex_c": 0.0007438677616361417,
+    "complex_s": 0.0007601431842594375,
+    "individual": 0.000148773552327303,
+    "population": 0.006520510742587525
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 2.6408505012417055e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 1.9514634459283865e-15,
+      "molecule_s": 5.389216830102566e-15,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 7.089272117716941e-15,
+      "individual": 1.3010426069826028e-15,
+      "population": 0.02620205237406045
+     },
+     "MA": {
+      "medium": 1.349107675114735,
+      "particle": 0.007490379278315309,
+      "molecule_c": 0.004476129190643261,
+      "molecule_s": 0.008596861938083077,
+      "complex_c": 0.007647200340157332,
+      "complex_s": 0.007814489860854878,
+      "individual": 0.0015294400680315183,
+      "population": 0.09118298054453128
+     },
+     "DA": {
+      "medium": 1.349107675114471,
+      "particle": 0.007490379278308579,
+      "molecule_c": 0.00447612919064131,
+      "molecule_s": 0.008596861938077687,
+      "complex_c": 0.007647200340150436,
+      "complex_s": 0.007814489860847788,
+      "individual": 0.0015294400680302173,
+      "population": 0.06498092817047083
+     },
+     "Dv1_same_tol": {
+      "medium": 1.349107675114882,
+      "particle": 0.007490379278311944,
+      "molecule_c": 0.004476129190643261,
+      "molecule_s": 0.00859686193808712,
+      "complex_c": 0.007647200340153884,
+      "complex_s": 0.007814489860860195,
+      "individual": 0.0015294400680307377,
+      "population": 0.06498092817047084
+     },
+     "Drem_same_tol": {
+      "medium": 0.15386018957106865,
+      "particle": 0.0007286112233639536,
+      "molecule_c": 0.0004354465679171367,
+      "molecule_s": 0.0008364260308047162,
+      "complex_c": 0.0007438677616361417,
+      "complex_s": 0.0007601431842594375,
+      "individual": 0.000148773552327303,
+      "population": 0.006520510742587525
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 2.6408505012417055e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 1.9514634459283865e-15,
+      "molecule_s": 5.389216830102566e-15,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 7.089272117716941e-15,
+      "individual": 6.505213034913013e-15,
+      "population": 0.026133577038631728
+     },
+     "MA": {
+      "medium": 1.349107675114735,
+      "particle": 0.007490379278315309,
+      "molecule_c": 0.004476129190643261,
+      "molecule_s": 0.008596861938083077,
+      "complex_c": 0.007647200340157332,
+      "complex_s": 0.007814489860854878,
+      "individual": 0.007647200340157591,
+      "population": 0.09094468679986423
+     },
+     "DA": {
+      "medium": 1.349107675114471,
+      "particle": 0.007490379278308579,
+      "molecule_c": 0.00447612919064131,
+      "molecule_s": 0.008596861938077687,
+      "complex_c": 0.007647200340150436,
+      "complex_s": 0.007814489860847788,
+      "individual": 0.007647200340151086,
+      "population": 0.0648111097612325
+     },
+     "Dv1_same_tol": {
+      "medium": 1.349107675114882,
+      "particle": 0.007490379278311944,
+      "molecule_c": 0.004476129190643261,
+      "molecule_s": 0.00859686193808712,
+      "complex_c": 0.007647200340153884,
+      "complex_s": 0.007814489860860195,
+      "individual": 0.007647200340153688,
+      "population": 0.0648111097612325
+     },
+     "Drem_same_tol": {
+      "medium": 0.15386018957106865,
+      "particle": 0.0007286112233639536,
+      "molecule_c": 0.0004354465679171367,
+      "molecule_s": 0.0008364260308047162,
+      "complex_c": 0.0007438677616361417,
+      "complex_s": 0.0007601431842594375,
+      "individual": 0.000743867761636515,
+      "population": 0.006503470315605275
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 0.1836608284225593,
+     "particle": 0.000899439954920159,
+     "molecule_c": 0.0005375306523038127,
+     "molecule_s": 0.0010324878330168913,
+     "complex_c": 0.000918272998225705,
+     "complex_s": 0.0009383636706448137,
+     "individual": 0.0009182729982250783,
+     "population": 0.007232085865352955
+    },
+    "MA": {
+     "medium": 1.8550246679050513,
+     "particle": 0.01093391478528814,
+     "molecule_c": 0.0065336776205846174,
+     "molecule_s": 0.012547922821314911,
+     "complex_c": 0.01116281766176951,
+     "complex_s": 0.011406998008964383,
+     "individual": 0.011162817661770625,
+     "population": 0.08283416561527646
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": 15.368850194174678,
+   "eps_model": 0.01,
+   "v1_published": {
+    "D": 1.35,
+    "D_removal": 0.154,
+    "density_ratio": 0.997,
+    "lost_at": []
+   },
+   "rel_err_D": -0.0006609813963837086,
+   "rel_err_Drem": -0.0009078599281256983
+  },
+  {
+   "receiver": "lactis",
+   "leak": 0.1,
+   "baseline_drift": 3.0671761426977656e-14,
+   "alone_drift": 2.5105843330190206e-14,
+   "density_ratio": 0.9653015421653841,
+   "nA_baseline": 0.005911248319504107,
+   "X_baseline": 0.38228299643281816,
+   "qX_baseline": 5.531182795698926,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 9.743540598303495,
+   "D_v1_layer": {
+    "medium": 9.743540598303495,
+    "particle": 1.474206732974245,
+    "molecule_c": 0.8697703158091388,
+    "molecule_s": 1.6299453075503045,
+    "complex_c": 1.5042539565863793,
+    "complex_s": 1.5361355335594595,
+    "individual": 0.3008507913172758,
+    "population": 7.470748982547481
+   },
+   "D_v1_step": {
+    "0.5": 1.2336585198740018,
+    "2.0": 3.658759888514865,
+    "4.0": 9.070951176487903,
+    "8.0": 9.743540598303495
+   },
+   "attained": {
+    "quantity": "medium",
+    "u": 8.0
+   },
+   "lost_at": [],
+   "D_removal": 2.0726737381958222,
+   "D_removal_layer": {
+    "medium": 2.0726737381958222,
+    "particle": 0.008263621883173177,
+    "molecule_c": 0.004939083823175397,
+    "molecule_s": 0.009488329362832202,
+    "complex_c": 0.008436677281429092,
+    "complex_s": 0.008621294550952669,
+    "individual": 0.001687335456285792,
+    "population": 0.07585381565661767
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 3.0671761426977656e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 1.9514634459283865e-15,
+      "molecule_s": 6.736521037628208e-15,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 7.089272117716941e-15,
+      "individual": 1.3010426069826028e-15,
+      "population": 0.3594571884427158
+     },
+     "MA": {
+      "medium": 9.743540598303188,
+      "particle": 1.474206732974245,
+      "molecule_c": 0.8697703158091388,
+      "molecule_s": 1.6299453075503005,
+      "complex_c": 1.5042539565863793,
+      "complex_s": 1.5361355335594526,
+      "individual": 0.3008507913172758,
+      "population": 7.830206170990198
+     },
+     "DA": {
+      "medium": 9.74354059830288,
+      "particle": 1.4742067329742383,
+      "molecule_c": 0.8697703158091368,
+      "molecule_s": 1.6299453075502939,
+      "complex_c": 1.5042539565863724,
+      "complex_s": 1.5361355335594455,
+      "individual": 0.30085079131727455,
+      "population": 7.470748982547482
+     },
+     "Dv1_same_tol": {
+      "medium": 9.743540598303495,
+      "particle": 1.474206732974245,
+      "molecule_c": 0.8697703158091388,
+      "molecule_s": 1.6299453075503045,
+      "complex_c": 1.5042539565863793,
+      "complex_s": 1.5361355335594595,
+      "individual": 0.3008507913172758,
+      "population": 7.470748982547481
+     },
+     "Drem_same_tol": {
+      "medium": 2.0726737381958222,
+      "particle": 0.008263621883173177,
+      "molecule_c": 0.004939083823175397,
+      "molecule_s": 0.009488329362832202,
+      "complex_c": 0.008436677281429092,
+      "complex_s": 0.008621294550952669,
+      "individual": 0.001687335456285792,
+      "population": 0.07585381565661767
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 3.0671761426977656e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 1.9514634459283865e-15,
+      "molecule_s": 6.736521037628208e-15,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 7.089272117716941e-15,
+      "individual": 6.505213034913013e-15,
+      "population": 0.3469845783461867
+     },
+     "MA": {
+      "medium": 9.743540598303188,
+      "particle": 1.474206732974245,
+      "molecule_c": 0.8697703158091388,
+      "molecule_s": 1.6299453075503005,
+      "complex_c": 1.5042539565863793,
+      "complex_s": 1.5361355335594526,
+      "individual": 1.504253956586379,
+      "population": 7.558510092329745
+     },
+     "DA": {
+      "medium": 9.74354059830288,
+      "particle": 1.4742067329742383,
+      "molecule_c": 0.8697703158091368,
+      "molecule_s": 1.6299453075502939,
+      "complex_c": 1.5042539565863724,
+      "complex_s": 1.5361355335594455,
+      "individual": 1.5042539565863726,
+      "population": 7.211525513983558
+     },
+     "Dv1_same_tol": {
+      "medium": 9.743540598303495,
+      "particle": 1.474206732974245,
+      "molecule_c": 0.8697703158091388,
+      "molecule_s": 1.6299453075503045,
+      "complex_c": 1.5042539565863793,
+      "complex_s": 1.5361355335594595,
+      "individual": 1.504253956586379,
+      "population": 7.211525513983559
+     },
+     "Drem_same_tol": {
+      "medium": 2.0726737381958222,
+      "particle": 0.008263621883173177,
+      "molecule_c": 0.004939083823175397,
+      "molecule_s": 0.009488329362832202,
+      "complex_c": 0.008436677281429092,
+      "complex_s": 0.008621294550952669,
+      "individual": 0.00843667728142896,
+      "population": 0.0732218052324618
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 2.3881262597658535,
+     "particle": 0.015053563940560379,
+     "molecule_c": 0.008995000596947399,
+     "molecule_s": 0.017273788107921573,
+     "complex_c": 0.015368690554009395,
+     "complex_s": 0.015704844619810466,
+     "individual": 0.01536869055400802,
+     "population": 0.1122319183435927
+    },
+    "MA": {
+     "medium": 9.92993081591993,
+     "particle": 3.686916350356519,
+     "molecule_c": 2.1684315573512305,
+     "molecule_s": 3.880152394717367,
+     "complex_c": 3.758134490529682,
+     "complex_s": 3.8329273645711632,
+     "individual": 3.758134490529682,
+     "population": 8.203516140168256
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": 20.461927135299536,
+   "eps_model": 0.1,
+   "v1_published": {
+    "D": 9.74,
+    "D_removal": 2.07,
+    "density_ratio": 0.965,
+    "lost_at": []
+   },
+   "rel_err_D": 0.00036351111945531756,
+   "rel_err_Drem": 0.001291660964165331
+  },
+  {
+   "receiver": "lactis",
+   "leak": 0.3,
+   "baseline_drift": 2.6408505012417058e-14,
+   "alone_drift": 2.5105843330190206e-14,
+   "density_ratio": 0.6480374728237237,
+   "nA_baseline": 0.01998684309655969,
+   "X_baseline": 0.09052532833020642,
+   "qX_baseline": 1.6602150537634417,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 17.9416187395459,
+   "D_v1_layer": {
+    "medium": 17.9416187395459,
+    "particle": 4.171604784283278,
+    "molecule_c": 2.459628120636824,
+    "molecule_s": 4.347981751513659,
+    "complex_c": 4.250982746901037,
+    "complex_s": 4.334106307166234,
+    "individual": 0.8501965493802074,
+    "population": 9.835566500691671
+   },
+   "D_v1_step": {
+    "0.5": 17.9416187395459,
+    "2.0": 9.561257981093409,
+    "4.0": 9.865087337331941,
+    "8.0": 9.944213303363794
+   },
+   "attained": {
+    "quantity": "medium",
+    "u": 0.5
+   },
+   "lost_at": [],
+   "D_removal": 22.39227100051829,
+   "D_removal_layer": {
+    "medium": 22.39227100051829,
+    "particle": 0.033386570823790304,
+    "molecule_c": 0.019960506469938803,
+    "molecule_s": 0.03836044479053407,
+    "complex_c": 0.03408603925620021,
+    "complex_s": 0.03483230172252881,
+    "individual": 0.006817207851240219,
+    "population": 0.3288755008868177
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 2.6408505012417055e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 3.902926891856773e-15,
+      "molecule_s": 8.08382524515385e-15,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 8.861590147146176e-15,
+      "individual": 1.3010426069826028e-15,
+      "population": 5.43120640296703
+     },
+     "MA": {
+      "medium": 17.941618739546104,
+      "particle": 4.1716047842832795,
+      "molecule_c": 2.45962812063682,
+      "molecule_s": 4.347981751513652,
+      "complex_c": 4.250982746901038,
+      "complex_s": 4.334106307166225,
+      "individual": 0.8501965493802079,
+      "population": 15.266772903658701
+     },
+     "DA": {
+      "medium": 17.94161873954584,
+      "particle": 4.171604784283272,
+      "molecule_c": 2.459628120636816,
+      "molecule_s": 4.347981751513644,
+      "complex_c": 4.250982746901031,
+      "complex_s": 4.334106307166216,
+      "individual": 0.8501965493802066,
+      "population": 9.835566500691671
+     },
+     "Dv1_same_tol": {
+      "medium": 17.9416187395459,
+      "particle": 4.171604784283278,
+      "molecule_c": 2.459628120636824,
+      "molecule_s": 4.347981751513659,
+      "complex_c": 4.250982746901037,
+      "complex_s": 4.334106307166234,
+      "individual": 0.8501965493802074,
+      "population": 9.835566500691671
+     },
+     "Drem_same_tol": {
+      "medium": 22.39227100051829,
+      "particle": 0.033386570823790304,
+      "molecule_c": 0.019960506469938803,
+      "molecule_s": 0.03836044479053407,
+      "complex_c": 0.03408603925620021,
+      "complex_s": 0.03483230172252881,
+      "individual": 0.006817207851240219,
+      "population": 0.3288755008868177
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 2.6408505012417055e-13,
+      "particle": 6.731012241567683e-15,
+      "molecule_c": 3.902926891856773e-15,
+      "molecule_s": 8.08382524515385e-15,
+      "complex_c": 6.8957513814567924e-15,
+      "complex_s": 8.861590147146176e-15,
+      "individual": 6.505213034913013e-15,
+      "population": 3.5196252717627807
+     },
+     "MA": {
+      "medium": 17.941618739546104,
+      "particle": 4.1716047842832795,
+      "molecule_c": 2.45962812063682,
+      "molecule_s": 4.347981751513652,
+      "complex_c": 4.250982746901038,
+      "complex_s": 4.334106307166225,
+      "individual": 4.250982746901039,
+      "population": 9.893440930660686
+     },
+     "DA": {
+      "medium": 17.94161873954584,
+      "particle": 4.171604784283272,
+      "molecule_c": 2.459628120636816,
+      "molecule_s": 4.347981751513644,
+      "complex_c": 4.250982746901031,
+      "complex_s": 4.334106307166216,
+      "individual": 4.250982746901033,
+      "population": 6.373815658897906
+     },
+     "Dv1_same_tol": {
+      "medium": 17.9416187395459,
+      "particle": 4.171604784283278,
+      "molecule_c": 2.459628120636824,
+      "molecule_s": 4.347981751513659,
+      "complex_c": 4.250982746901037,
+      "complex_s": 4.334106307166234,
+      "individual": 4.250982746901037,
+      "population": 6.3738156588979065
+     },
+     "Drem_same_tol": {
+      "medium": 22.39227100051829,
+      "particle": 0.033386570823790304,
+      "molecule_c": 0.019960506469938803,
+      "molecule_s": 0.03836044479053407,
+      "complex_c": 0.03408603925620021,
+      "complex_s": 0.03483230172252881,
+      "individual": 0.034086039256201094,
+      "population": 0.21312364846832965
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 9.56202844846525,
+     "particle": 0.9215365205340363,
+     "molecule_c": 0.5458320184914633,
+     "molecule_s": 1.0328711601564846,
+     "complex_c": 0.9405217744189039,
+     "complex_s": 0.9607085072119633,
+     "individual": 0.9405217744189039,
+     "population": 1.8065405681337
+    },
+    "MA": {
+     "medium": 9.950900720209106,
+     "particle": 4.447661348853442,
+     "molecule_c": 2.627852025196139,
+     "molecule_s": 4.611205894173257,
+     "complex_c": 4.531502268280153,
+     "complex_s": 4.619156867909514,
+     "individual": 4.531502268280153,
+     "population": 9.270391654033867
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": true
+    }
+   },
+   "g_closed": 71.22011168580156,
+   "eps_model": 0.3,
+   "v1_published": {
+    "D": 17.9,
+    "D_removal": 22.4,
+    "density_ratio": 0.648,
+    "lost_at": []
+   },
+   "rel_err_D": 0.0023250692483742785,
+   "rel_err_Drem": -0.00034504461971918143
+  },
+  {
+   "receiver": "cell",
+   "leak": 0,
+   "baseline_drift": 1.9916789481639994e-14,
+   "alone_drift": 1.9916789481639994e-14,
+   "density_ratio": 1.0,
+   "nA_baseline": 0.004331306990881459,
+   "X_baseline": 0.595744680851064,
+   "qX_baseline": 7.466666666666668,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 3.571853981418081e-12,
+   "D_v1_layer": {
+    "medium": 1.2166667578721657e-13,
+    "particle": 1.431908449441728e-13,
+    "molecule_c": 1.3747015061380076e-13,
+    "molecule_s": 0.0,
+    "complex_c": 4.016328483974804e-14,
+    "complex_s": 3.571853981418081e-12,
+    "individual": 5.126107871511403e-14,
+    "population": 4.9960036108132044e-14
+   },
+   "D_v1_step": {
+    "0.5": 1.0040695523801979e-13,
+    "2.0": 1.678935972832462e-13,
+    "4.0": 3.571853981418081e-12,
+    "8.0": 1.3332726843081316e-13
+   },
+   "attained": {
+    "quantity": "complex_s:r_14",
+    "u": 4.0
+   },
+   "lost_at": [],
+   "D_removal": 2.5019438026522964e-13,
+   "D_removal_layer": {
+    "medium": 6.267677237523278e-14,
+    "particle": 3.143213669506232e-14,
+    "molecule_c": 5.86762837985735e-14,
+    "molecule_s": 0.0,
+    "complex_c": 2.793967641025951e-14,
+    "complex_s": 2.5019438026522964e-13,
+    "individual": 6.7654215563094664e-15,
+    "population": 3.552713678800501e-14
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 9.585859304447364e-14,
+      "particle": 8.731149081961755e-14,
+      "molecule_c": 1.056173108374323e-13,
+      "molecule_s": 0.0,
+      "complex_c": 8.381902923077853e-14,
+      "complex_s": 1.991678948163999e-13,
+      "individual": 1.613292832658411e-14,
+      "population": 1.176836406102666e-13
+     },
+     "MA": {
+      "medium": 2.1015153090519222e-13,
+      "particle": 1.3969838531138807e-13,
+      "molecule_c": 1.6597005988739362e-13,
+      "molecule_s": 0.0,
+      "complex_c": 1.2223608429488536e-13,
+      "complex_s": 3.659092811378983e-12,
+      "individual": 5.204170427930359e-14,
+      "population": 1.4876988529977098e-13
+     },
+     "DA": {
+      "medium": 1.142929378607186e-13,
+      "particle": 5.238689449177052e-14,
+      "molecule_c": 6.035274904996132e-14,
+      "molecule_s": 0.0,
+      "complex_c": 3.8417055064106834e-14,
+      "complex_s": 3.4599249165625833e-12,
+      "individual": 3.590877595271948e-14,
+      "population": 3.108624468950438e-14
+     },
+     "Dv1_same_tol": {
+      "medium": 1.2166667578721657e-13,
+      "particle": 1.431908449441728e-13,
+      "molecule_c": 1.3747015061380076e-13,
+      "molecule_s": 0.0,
+      "complex_c": 4.016328483974804e-14,
+      "complex_s": 3.571853981418081e-12,
+      "individual": 5.126107871511403e-14,
+      "population": 4.9960036108132044e-14
+     },
+     "Drem_same_tol": {
+      "medium": 6.267677237523278e-14,
+      "particle": 3.143213669506232e-14,
+      "molecule_c": 5.86762837985735e-14,
+      "molecule_s": 0.0,
+      "complex_c": 2.793967641025951e-14,
+      "complex_s": 2.5019438026522964e-13,
+      "individual": 6.7654215563094664e-15,
+      "population": 3.552713678800501e-14
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 9.585859304447364e-14,
+      "particle": 8.731149081961755e-14,
+      "molecule_c": 1.056173108374323e-13,
+      "molecule_s": 0.0,
+      "complex_c": 8.381902923077853e-14,
+      "complex_s": 1.991678948163999e-13,
+      "individual": 8.066464163292055e-14,
+      "population": 1.176836406102666e-13
+     },
+     "MA": {
+      "medium": 2.1015153090519222e-13,
+      "particle": 1.3969838531138807e-13,
+      "molecule_c": 1.6597005988739362e-13,
+      "molecule_s": 0.0,
+      "complex_c": 1.2223608429488536e-13,
+      "complex_s": 3.659092811378983e-12,
+      "individual": 2.602085213965179e-13,
+      "population": 1.4876988529977098e-13
+     },
+     "DA": {
+      "medium": 1.142929378607186e-13,
+      "particle": 5.238689449177052e-14,
+      "molecule_c": 6.035274904996132e-14,
+      "molecule_s": 0.0,
+      "complex_c": 3.8417055064106834e-14,
+      "complex_s": 3.4599249165625833e-12,
+      "individual": 1.7954387976359734e-13,
+      "population": 3.108624468950438e-14
+     },
+     "Dv1_same_tol": {
+      "medium": 1.2166667578721657e-13,
+      "particle": 1.431908449441728e-13,
+      "molecule_c": 1.3747015061380076e-13,
+      "molecule_s": 0.0,
+      "complex_c": 4.016328483974804e-14,
+      "complex_s": 3.571853981418081e-12,
+      "individual": 2.563053935755701e-13,
+      "population": 4.9960036108132044e-14
+     },
+     "Drem_same_tol": {
+      "medium": 6.267677237523278e-14,
+      "particle": 3.143213669506232e-14,
+      "molecule_c": 5.86762837985735e-14,
+      "molecule_s": 0.0,
+      "complex_c": 2.793967641025951e-14,
+      "complex_s": 2.5019438026522964e-13,
+      "individual": 3.382710778154733e-14,
+      "population": 3.552713678800501e-14
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 1.1982324130559207e-13,
+     "particle": 1.0477378898354106e-13,
+     "molecule_c": 9.55585193291054e-14,
+     "molecule_s": 0.0,
+     "complex_c": 1.0652001631411437e-13,
+     "complex_s": 2.617164898827073e-13,
+     "individual": 1.0148132334464198e-13,
+     "population": 1.2434497875801753e-13
+    },
+    "MA": {
+     "medium": 1.4931819301158397e-13,
+     "particle": 1.0652001879993341e-13,
+     "molecule_c": 1.3579368536241296e-13,
+     "molecule_s": 0.0,
+     "complex_c": 1.0652001631411437e-13,
+     "complex_s": 2.8640672477730234e-13,
+     "individual": 1.0538445116558974e-13,
+     "population": 1.354472090042691e-13
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": null,
+   "eps_model": 0,
+   "v1_published": {
+    "D": 0,
+    "D_removal": 0,
+    "density_ratio": 1,
+    "lost_at": []
+   },
+   "rel_err_D": 3.571853981418081e-12,
+   "rel_err_Drem": 2.5019438026522964e-13
+  },
+  {
+   "receiver": "cell",
+   "leak": 0.001,
+   "baseline_drift": 2.1383839986844125e-14,
+   "alone_drift": 1.9916789481639994e-14,
+   "density_ratio": 0.999,
+   "nA_baseline": 0.004331306990881459,
+   "X_baseline": 0.595744680851064,
+   "qX_baseline": 7.466666666666668,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 0.07232220103246877,
+   "D_v1_layer": {
+    "medium": 0.056761351840379094,
+    "particle": 0.05451098369150616,
+    "molecule_c": 0.055262584063338824,
+    "molecule_s": 0.0,
+    "complex_c": 0.05451098496419598,
+    "complex_s": 0.06326640619513957,
+    "individual": 0.010902196677478385,
+    "population": 0.07232220103246877
+   },
+   "D_v1_step": {
+    "0.5": 0.005611275806266564,
+    "2.0": 0.010387265129968286,
+    "4.0": 0.03104507314114494,
+    "8.0": 0.07232220103246877
+   },
+   "attained": {
+    "quantity": "population",
+    "u": 8.0
+   },
+   "lost_at": [],
+   "D_removal": 0.010009425246638937,
+   "D_removal_layer": {
+    "medium": 0.00785230369635901,
+    "particle": 0.0075388790238945565,
+    "molecule_c": 0.007643559478656944,
+    "molecule_s": 0.0,
+    "complex_c": 0.007538879201329529,
+    "complex_s": 0.00875995609872886,
+    "individual": 0.001507775796309104,
+    "population": 0.010009425246638937
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 2.138383998684412e-13,
+      "particle": 8.90577206360099e-14,
+      "molecule_c": 8.047033206661509e-14,
+      "molecule_s": 0.0,
+      "complex_c": 8.731148878206097e-14,
+      "complex_s": 1.6130953464468752e-13,
+      "individual": 1.7173762412170185e-14,
+      "population": 0.010010010010010019
+     },
+     "MA": {
+      "medium": 0.05676135184037725,
+      "particle": 0.05451098369150965,
+      "molecule_c": 0.055262584063353916,
+      "molecule_s": 0.0,
+      "complex_c": 0.054510984964202966,
+      "complex_s": 0.06326640619519389,
+      "individual": 0.010902196677479166,
+      "population": 0.08233221104234431
+     },
+     "DA": {
+      "medium": 0.05676135184016341,
+      "particle": 0.054510983691420586,
+      "molecule_c": 0.055262584063273446,
+      "molecule_s": 0.0,
+      "complex_c": 0.054510984964115654,
+      "complex_s": 0.06326640619503257,
+      "individual": 0.010902196677461992,
+      "population": 0.07232220103233429
+     },
+     "Dv1_same_tol": {
+      "medium": 0.056761351840379094,
+      "particle": 0.05451098369150616,
+      "molecule_c": 0.055262584063338824,
+      "molecule_s": 0.0,
+      "complex_c": 0.05451098496419598,
+      "complex_s": 0.06326640619513957,
+      "individual": 0.010902196677478385,
+      "population": 0.07232220103246877
+     },
+     "Drem_same_tol": {
+      "medium": 0.00785230369635901,
+      "particle": 0.0075388790238945565,
+      "molecule_c": 0.007643559478656944,
+      "molecule_s": 0.0,
+      "complex_c": 0.007538879201329529,
+      "complex_s": 0.00875995609872886,
+      "individual": 0.001507775796309104,
+      "population": 0.010009425246638937
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 2.138383998684412e-13,
+      "particle": 8.90577206360099e-14,
+      "molecule_c": 8.047033206661509e-14,
+      "molecule_s": 0.0,
+      "complex_c": 8.731148878206097e-14,
+      "complex_s": 1.6130953464468752e-13,
+      "individual": 8.58688120608509e-14,
+      "population": 0.010000000000000009
+     },
+     "MA": {
+      "medium": 0.05676135184037725,
+      "particle": 0.05451098369150965,
+      "molecule_c": 0.055262584063353916,
+      "molecule_s": 0.0,
+      "complex_c": 0.054510984964202966,
+      "complex_s": 0.06326640619519389,
+      "individual": 0.05451098338739582,
+      "population": 0.08224987883130197
+     },
+     "DA": {
+      "medium": 0.05676135184016341,
+      "particle": 0.054510983691420586,
+      "molecule_c": 0.055262584063273446,
+      "molecule_s": 0.0,
+      "complex_c": 0.054510984964115654,
+      "complex_s": 0.06326640619503257,
+      "individual": 0.054510983387309954,
+      "population": 0.07224987883130196
+     },
+     "Dv1_same_tol": {
+      "medium": 0.056761351840379094,
+      "particle": 0.05451098369150616,
+      "molecule_c": 0.055262584063338824,
+      "molecule_s": 0.0,
+      "complex_c": 0.05451098496419598,
+      "complex_s": 0.06326640619513957,
+      "individual": 0.05451098338739192,
+      "population": 0.0722498788314363
+     },
+     "Drem_same_tol": {
+      "medium": 0.00785230369635901,
+      "particle": 0.0075388790238945565,
+      "molecule_c": 0.007643559478656944,
+      "molecule_s": 0.0,
+      "complex_c": 0.007538879201329529,
+      "complex_s": 0.00875995609872886,
+      "individual": 0.007538878981545519,
+      "population": 0.009999415821392299
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 0.012715054647031812,
+     "particle": 0.012178998863330888,
+     "molecule_c": 0.012352283886846107,
+     "molecule_s": 0.0,
+     "complex_c": 0.012178999135826032,
+     "complex_s": 0.01435483412940357,
+     "individual": 0.01217899880157543,
+     "population": 0.011111696969774432
+    },
+    "MA": {
+     "medium": 0.12209836271277491,
+     "particle": 0.11737430571388625,
+     "molecule_c": 0.11897541469371,
+     "molecule_s": 0.0,
+     "complex_c": 0.11737430838559908,
+     "complex_s": 0.13422997517076457,
+     "individual": 0.11737430506435988,
+     "population": 0.09255952494769959
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": 10.010010010010008,
+   "eps_model": 0.013348571426997708,
+   "v1_published": {
+    "D": 0.0723,
+    "D_removal": 0.01,
+    "density_ratio": 0.999,
+    "lost_at": []
+   },
+   "rel_err_D": 0.00030706822225123886,
+   "rel_err_Drem": 0.0009425246638936624
+  },
+  {
+   "receiver": "cell",
+   "leak": 0.01,
+   "baseline_drift": 2.1233602009351728e-14,
+   "alone_drift": 1.9916789481639994e-14,
+   "density_ratio": 0.99,
+   "nA_baseline": 0.004331306990881459,
+   "X_baseline": 0.595744680851064,
+   "qX_baseline": 7.466666666666668,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 0.72975871616368,
+   "D_v1_layer": {
+    "medium": 0.5582108019944486,
+    "particle": 0.5372394181106082,
+    "molecule_c": 0.5442420596662911,
+    "molecule_s": 0.0,
+    "complex_c": 0.537239430201539,
+    "complex_s": 0.6186111089650947,
+    "individual": 0.10744788303697342,
+    "population": 0.72975871616368
+   },
+   "D_v1_step": {
+    "0.5": 0.056622758002311306,
+    "2.0": 0.10481589208239557,
+    "4.0": 0.3132661161736571,
+    "8.0": 0.72975871616368
+   },
+   "attained": {
+    "quantity": "population",
+    "u": 8.0
+   },
+   "lost_at": [],
+   "D_removal": 0.10100419978925577,
+   "D_removal_layer": {
+    "medium": 0.07905811989104077,
+    "particle": 0.07587958804017224,
+    "molecule_c": 0.07694133461336769,
+    "molecule_s": 0.0,
+    "complex_c": 0.0758795898553802,
+    "complex_s": 0.08830003606885896,
+    "individual": 0.015175917521294087,
+    "population": 0.10100419978925577
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 1.2535354475046555e-13,
+      "particle": 8.90577206360099e-14,
+      "molecule_c": 1.2238196335131044e-13,
+      "molecule_s": 0.0,
+      "complex_c": 8.731148878206097e-14,
+      "complex_s": 2.1233602009351724e-13,
+      "individual": 1.7433970933566703e-14,
+      "population": 0.10101010101010109
+     },
+     "MA": {
+      "medium": 0.558210801994445,
+      "particle": 0.5372394181106117,
+      "molecule_c": 0.5442420596663045,
+      "molecule_s": 0.0,
+      "complex_c": 0.5372394302015442,
+      "complex_s": 0.6186111089651474,
+      "individual": 0.10744788303697395,
+      "population": 0.8307688171736556
+     },
+     "DA": {
+      "medium": 0.5582108019943196,
+      "particle": 0.5372394181105227,
+      "molecule_c": 0.5442420596661821,
+      "molecule_s": 0.0,
+      "complex_c": 0.5372394302014569,
+      "complex_s": 0.618611108964935,
+      "individual": 0.10744788303695652,
+      "population": 0.7297587161635545
+     },
+     "Dv1_same_tol": {
+      "medium": 0.5582108019944486,
+      "particle": 0.5372394181106082,
+      "molecule_c": 0.5442420596662911,
+      "molecule_s": 0.0,
+      "complex_c": 0.537239430201539,
+      "complex_s": 0.6186111089650947,
+      "individual": 0.10744788303697342,
+      "population": 0.72975871616368
+     },
+     "Drem_same_tol": {
+      "medium": 0.07905811989104077,
+      "particle": 0.07587958804017224,
+      "molecule_c": 0.07694133461336769,
+      "molecule_s": 0.0,
+      "complex_c": 0.0758795898553802,
+      "complex_s": 0.08830003606885896,
+      "individual": 0.015175917521294087,
+      "population": 0.10100419978925577
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 1.2535354475046555e-13,
+      "particle": 8.90577206360099e-14,
+      "molecule_c": 1.2238196335131044e-13,
+      "molecule_s": 0.0,
+      "complex_c": 8.731148878206097e-14,
+      "complex_s": 2.1233602009351724e-13,
+      "individual": 8.71698546678335e-14,
+      "population": 0.10000000000000009
+     },
+     "MA": {
+      "medium": 0.558210801994445,
+      "particle": 0.5372394181106117,
+      "molecule_c": 0.5442420596663045,
+      "molecule_s": 0.0,
+      "complex_c": 0.5372394302015442,
+      "complex_s": 0.6186111089651474,
+      "individual": 0.5372394151848696,
+      "population": 0.822461129001919
+     },
+     "DA": {
+      "medium": 0.5582108019943196,
+      "particle": 0.5372394181105227,
+      "molecule_c": 0.5442420596661821,
+      "molecule_s": 0.0,
+      "complex_c": 0.5372394302014569,
+      "complex_s": 0.618611108964935,
+      "individual": 0.5372394151847825,
+      "population": 0.722461129001919
+     },
+     "Dv1_same_tol": {
+      "medium": 0.5582108019944486,
+      "particle": 0.5372394181106082,
+      "molecule_c": 0.5442420596662911,
+      "molecule_s": 0.0,
+      "complex_c": 0.537239430201539,
+      "complex_s": 0.6186111089650947,
+      "individual": 0.5372394151848671,
+      "population": 0.7224611290020433
+     },
+     "Drem_same_tol": {
+      "medium": 0.07905811989104077,
+      "particle": 0.07587958804017224,
+      "molecule_c": 0.07694133461336769,
+      "molecule_s": 0.0,
+      "complex_c": 0.0758795898553802,
+      "complex_s": 0.08830003606885896,
+      "individual": 0.07587958760647041,
+      "population": 0.09999415779136323
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 0.12664511279309412,
+     "particle": 0.1213719721328851,
+     "molecule_c": 0.12307677671657728,
+     "molecule_s": 0.0,
+     "complex_c": 0.12137197482806399,
+     "complex_s": 0.14278478328146008,
+     "individual": 0.12137197151975715,
+     "population": 0.110902974443855
+    },
+    "MA": {
+     "medium": 1.1661121538632966,
+     "particle": 1.1258458458291178,
+     "molecule_c": 1.1394500656934055,
+     "molecule_s": 0.0,
+     "complex_c": 1.1258458682098265,
+     "complex_s": 1.265186920626611,
+     "individual": 1.1258458403149354,
+     "population": 0.9088030282686965
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": false
+    }
+   },
+   "g_closed": 10.1010101010101,
+   "eps_model": 0.1334857142699771,
+   "v1_published": {
+    "D": 0.73,
+    "D_removal": 0.101,
+    "density_ratio": 0.99,
+    "lost_at": []
+   },
+   "rel_err_D": -0.00033052580317805,
+   "rel_err_Drem": 4.158207183935225e-05
+  },
+  {
+   "receiver": "cell",
+   "leak": 0.1,
+   "baseline_drift": 1.640656688645799e-14,
+   "alone_drift": 1.9916789481639994e-14,
+   "density_ratio": 0.9,
+   "nA_baseline": 0.004331306990881459,
+   "X_baseline": 0.595744680851064,
+   "qX_baseline": 7.466666666666668,
+   "admissible_steps": [
+    0.5,
+    2.0,
+    4.0,
+    8.0
+   ],
+   "D_v1": 7.7679401746810255,
+   "D_v1_layer": {
+    "medium": 4.4560560300835546,
+    "particle": 4.359229279167406,
+    "molecule_c": 4.390677427964219,
+    "molecule_s": 0.0,
+    "complex_c": 4.359229335089532,
+    "complex_s": 4.6922287681993335,
+    "individual": 0.8718458529595765,
+    "population": 7.7679401746810255
+   },
+   "D_v1_step": {
+    "0.5": 0.6228352040680827,
+    "2.0": 1.1527176683167148,
+    "4.0": 3.4414858178507273,
+    "8.0": 7.7679401746810255
+   },
+   "attained": {
+    "quantity": "population",
+    "u": 8.0
+   },
+   "lost_at": [],
+   "D_removal": 1.1110461482289717,
+   "D_removal_layer": {
+    "medium": 0.8484228690982022,
+    "particle": 0.8113034592182807,
+    "molecule_c": 0.8236227804215359,
+    "molecule_s": 0.0,
+    "complex_c": 0.8113034793161232,
+    "complex_s": 0.9589911936860281,
+    "individual": 0.1622606909145907,
+    "population": 1.1110461482289717
+   },
+   "v2": {
+    "same_tol": {
+     "M0": {
+      "medium": 1.6406566886457991e-13,
+      "particle": 8.55652610032252e-14,
+      "molecule_c": 1.2573489385408608e-13,
+      "molecule_s": 0.0,
+      "complex_c": 8.556525900641975e-14,
+      "complex_s": 1.4484937804829084e-13,
+      "individual": 1.6913553890773664e-14,
+      "population": 1.1111111111111107
+     },
+     "MA": {
+      "medium": 4.456056030083553,
+      "particle": 4.359229279167409,
+      "molecule_c": 4.390677427964234,
+      "molecule_s": 0.0,
+      "complex_c": 4.359229335089539,
+      "complex_s": 4.6922287681993895,
+      "individual": 0.8718458529595773,
+      "population": 8.879051285791997
+     },
+     "DA": {
+      "medium": 4.4560560300833885,
+      "particle": 4.359229279167324,
+      "molecule_c": 4.390677427964108,
+      "molecule_s": 0.0,
+      "complex_c": 4.359229335089454,
+      "complex_s": 4.692228768199245,
+      "individual": 0.8718458529595604,
+      "population": 7.767940174680886
+     },
+     "Dv1_same_tol": {
+      "medium": 4.4560560300835546,
+      "particle": 4.359229279167406,
+      "molecule_c": 4.390677427964219,
+      "molecule_s": 0.0,
+      "complex_c": 4.359229335089532,
+      "complex_s": 4.6922287681993335,
+      "individual": 0.8718458529595765,
+      "population": 7.7679401746810255
+     },
+     "Drem_same_tol": {
+      "medium": 0.8484228690982022,
+      "particle": 0.8113034592182807,
+      "molecule_c": 0.8236227804215359,
+      "molecule_s": 0.0,
+      "complex_c": 0.8113034793161232,
+      "complex_s": 0.9589911936860281,
+      "individual": 0.1622606909145907,
+      "population": 1.1110461482289717
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    },
+    "alone10": {
+     "M0": {
+      "medium": 1.6406566886457991e-13,
+      "particle": 8.55652610032252e-14,
+      "molecule_c": 1.2573489385408608e-13,
+      "molecule_s": 0.0,
+      "complex_c": 8.556525900641975e-14,
+      "complex_s": 1.4484937804829084e-13,
+      "individual": 8.456776945386832e-14,
+      "population": 0.9999999999999998
+     },
+     "MA": {
+      "medium": 4.456056030083553,
+      "particle": 4.359229279167409,
+      "molecule_c": 4.390677427964234,
+      "molecule_s": 0.0,
+      "complex_c": 4.359229335089539,
+      "complex_s": 4.6922287681993895,
+      "individual": 4.359229264797886,
+      "population": 7.991146157212798
+     },
+     "DA": {
+      "medium": 4.4560560300833885,
+      "particle": 4.359229279167324,
+      "molecule_c": 4.390677427964108,
+      "molecule_s": 0.0,
+      "complex_c": 4.359229335089454,
+      "complex_s": 4.692228768199245,
+      "individual": 4.3592292647978015,
+      "population": 6.991146157212798
+     },
+     "Dv1_same_tol": {
+      "medium": 4.4560560300835546,
+      "particle": 4.359229279167406,
+      "molecule_c": 4.390677427964219,
+      "molecule_s": 0.0,
+      "complex_c": 4.359229335089532,
+      "complex_s": 4.6922287681993335,
+      "individual": 4.359229264797882,
+      "population": 6.991146157212924
+     },
+     "Drem_same_tol": {
+      "medium": 0.8484228690982022,
+      "particle": 0.8113034592182807,
+      "molecule_c": 0.8236227804215359,
+      "molecule_s": 0.0,
+      "complex_c": 0.8113034793161232,
+      "complex_s": 0.9589911936860281,
+      "individual": 0.8113034545729534,
+      "population": 0.9999415334060746
+     },
+     "bridge_ok": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": true
+     },
+     "M0_le_Drem": {
+      "medium": true,
+      "particle": true,
+      "molecule_c": true,
+      "molecule_s": true,
+      "complex_c": true,
+      "complex_s": true,
+      "individual": true,
+      "population": false
+     },
+     "M_A_strict_inf": false
+    }
+   },
+   "protocolII": {
+    "M0": {
+     "medium": 1.2132323076728204,
+     "particle": 1.168693003105961,
+     "molecule_c": 1.1830962316752722,
+     "molecule_s": 0.0,
+     "complex_c": 1.1686930269526594,
+     "complex_s": 1.349749345539271,
+     "individual": 1.1686929975008353,
+     "population": 1.0872759774510032
+    },
+    "MA": {
+     "medium": 4.562913251750066,
+     "particle": 4.467029117058546,
+     "molecule_c": 4.498508949068309,
+     "molecule_s": 0.0,
+     "complex_c": 4.467029182678138,
+     "complex_s": 4.740750832148789,
+     "individual": 4.467029099918402,
+     "population": 4.17775747183004
+    },
+    "lost": {
+     "1.0": false,
+     "0.5": false,
+     "2.0": false,
+     "4.0": false,
+     "8.0": true
+    }
+   },
+   "g_closed": 11.11111111111111,
+   "eps_model": 1.334857142699771,
+   "v1_published": {
+    "D": 7.77,
+    "D_removal": 1.11,
+    "density_ratio": 0.9,
+    "lost_at": []
+   },
+   "rel_err_D": -0.00026509978365174547,
+   "rel_err_Drem": 0.000942475881956506
+  }
+ ],
+ "H0": {
+  "H0a": {
+   "max_M0_inner": 6.533391977430411e-13,
+   "passed": true
+  },
+  "H0b": {
+   "max_abs_rel": 3.167754947241974e-11,
+   "n": 102,
+   "passed": true
+  },
+  "H0c": {
+   "items": {
+    "yeast_eps0.3": {
+     "pred": 6.9,
+     "M0_pop": 6.942451104438927,
+     "formula": 6.942451104438927,
+     "rel": 0.006152333976656044
+    },
+    "ecoli_eps0.3": {
+     "pred": 4.0,
+     "M0_pop": 3.9719703431042075,
+     "formula": 3.971970343104154,
+     "rel": -0.007007414223948127
+    },
+    "lactis_eps0.3": {
+     "pred": 3.5,
+     "M0_pop": 3.5196252717627807,
+     "formula": 3.519625271762763,
+     "rel": 0.0056072205036517
+    },
+    "yeast_eps0.1": {
+     "pred": 1.3,
+     "M0_pop": 1.2926228456920164,
+     "formula": 1.2926228456920152,
+     "rel": -0.005674734083064403
+    },
+    "ecoli_eps0.1": {
+     "pred": 1.3,
+     "M0_pop": 1.2882171935819853,
+     "formula": 1.2882171935819853,
+     "rel": -0.009063697244626745
+    },
+    "lactis_eps0.1": {
+     "pred": 0.35,
+     "M0_pop": 0.3469845783461867,
+     "formula": 0.3469845783461589,
+     "rel": -0.008615490439466522
+    }
+   },
+   "passed": true
+  },
+  "H0d": {
+   "passed": false,
+   "failures": [
+    {
+     "receiver": "cell",
+     "leak": 0.001,
+     "tol": "same_tol",
+     "M0": 0.010010010010010019,
+     "Drem": 0.010009425246638937,
+     "ok": false,
+     "rel_gap": 5.8421273616847924e-05,
+     "per_layer_ok": false,
+     "worst_layer": "population",
+     "worst_layer_rel_shortfall": 5.841786077101971e-05
+    },
+    {
+     "receiver": "cell",
+     "leak": 0.001,
+     "tol": "alone10",
+     "M0": 0.010000000000000009,
+     "Drem": 0.009999415821392299,
+     "ok": false,
+     "rel_gap": 5.842127361681548e-05,
+     "per_layer_ok": false,
+     "worst_layer": "population",
+     "worst_layer_rel_shortfall": 5.8417860770987263e-05
+    },
+    {
+     "receiver": "cell",
+     "leak": 0.01,
+     "tol": "same_tol",
+     "M0": 0.10101010101010109,
+     "Drem": 0.10100419978925577,
+     "ok": false,
+     "rel_gap": 5.842549970822692e-05,
+     "per_layer_ok": false,
+     "worst_layer": "population",
+     "worst_layer_rel_shortfall": 5.8422086368636836e-05
+    },
+    {
+     "receiver": "cell",
+     "leak": 0.01,
+     "tol": "alone10",
+     "M0": 0.10000000000000009,
+     "Drem": 0.09999415779136323,
+     "ok": false,
+     "rel_gap": 5.8425499708226916e-05,
+     "per_layer_ok": false,
+     "worst_layer": "population",
+     "worst_layer_rel_shortfall": 5.842208636863683e-05
+    },
+    {
+     "receiver": "cell",
+     "leak": 0.1,
+     "tol": "same_tol",
+     "M0": 1.1111111111111107,
+     "Drem": 1.1110461482289717,
+     "ok": false,
+     "rel_gap": 5.8470012467553005e-05,
+     "per_layer_ok": false,
+     "worst_layer": "population",
+     "worst_layer_rel_shortfall": 5.846659392507727e-05
+    },
+    {
+     "receiver": "cell",
+     "leak": 0.1,
+     "tol": "alone10",
+     "M0": 0.9999999999999998,
+     "Drem": 0.9999415334060746,
+     "ok": false,
+     "rel_gap": 5.847001246764182e-05,
+     "per_layer_ok": false,
+     "worst_layer": "population",
+     "worst_layer_rel_shortfall": 5.846659392516608e-05
+    }
+   ],
+   "n_per_layer_fail": 30,
+   "n": 38,
+   "pop_layer_shortfall": {
+    "yeast_0.001": 5.3002927757832905e-05,
+    "yeast_0.01": 5.3002901422393284e-05,
+    "yeast_0.1": 5.3003061248369915e-05,
+    "yeast_0.3": 5.300384657787543e-05,
+    "ecoli_0.001": 9.142933261228907e-05,
+    "ecoli_0.01": 9.144866312598134e-05,
+    "ecoli_0.1": 9.174870169041862e-05,
+    "ecoli_0.3": 9.441108882113967e-05,
+    "lactis_0.001": 0.7480082052494222,
+    "lactis_0.01": 0.7511450382015604,
+    "lactis_0.1": 0.7889767736034413,
+    "lactis_0.3": 0.9394470626807415,
+    "cell_0.001": 5.8417860770987263e-05,
+    "cell_0.01": 5.842208636863683e-05,
+    "cell_0.1": 5.846659392516608e-05
+   }
+  },
+  "bridge_inequality_all": true,
+  "xeno_max_dev": 3.659092811378983e-12
+ },
+ "reproduction": {
+  "max_abs_rel_err_D": 0.0038225367421024226,
+  "max_abs_rel_err_Drem": 0.0016508264881067714,
+  "n_within_1pct_D": 15,
+  "n_within_1pct_Drem": 15,
+  "n_leaky": 15,
+  "lost_match": true
+ },
+ "n_runs": 247,
+ "seconds": 6.7561726570129395
+}

@@ -1,0 +1,623 @@
+{
+ "registered": "2026-12-13",
+ "verdicts": [
+  {
+   "id": "H0a",
+   "kind": "検証",
+   "kind_reason": "単一栄養のケモスタットでは残存基質が単独と同じになる（構成）",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "内部階層の M0 最大 6.5e-13（閾値 1e-6）",
+   "data": {}
+  },
+  {
+   "id": "H0b",
+   "kind": "検証",
+   "kind_reason": "命題 (i)（M0=0 の階層だけで検定）",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "D_A と D_v1 の相対差 最大 3.2e-11（n=102）",
+   "data": {}
+  },
+  {
+   "id": "H0c",
+   "kind": "検証",
+   "kind_reason": "M0 の定義そのもの",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "集団階層 M0 の予測との相対差 最大 0.009（許容 0.05）",
+   "data": {}
+  },
+  {
+   "id": "H0d",
+   "kind": "検証",
+   "kind_reason": "命題 (i) の T→∞ の極限",
+   "verdict": "不成立",
+   "as_registered": "不成立",
+   "as_registered_note": "",
+   "evidence": "M0 ≤ D_removal が破れる例が 6 件（全階層最大で比較）。いずれも成長細胞で相対 5.8e-05 の超過。階層ごとに比べると 30/38 件で集団階層の M0 が D_removal を上回る（中央値 9.1e-05、L. lactis は 0.94）。除去実行が時間幅 T で単独定常に戻りきらないため",
+   "data": {}
+  },
+  {
+   "id": "H1a",
+   "kind": "予測",
+   "kind_reason": "",
+   "verdict": "条件つき",
+   "as_registered": "不成立",
+   "as_registered_note": "M0≈0 の例で ξ が定義できず、Tier 3 の L. lactis（集団階層）が範囲外",
+   "evidence": "Tier 0・1：M0>0 の線形域（M_AB≤1）11 件中 11 件で ξ∈[0.9,1.1]（範囲 0.961〜1.000）。M0≈0（構造的ゼロの基準）の 13 件では ξ≈0 で積則は定義上成り立たない。Tier 3：線形域 1 件中 0 件（[('T3:lactis:pop', 2.2)]）",
+   "data": {
+    "xi": [
+     [
+      "T0:eps0.002_I:pop",
+      0.9999767875226787
+     ],
+     [
+      "T0:eps0.002_II:env",
+      0.9784261161352954
+     ],
+     [
+      "T0:eps0.002_II:cell",
+      0.9608114215107068
+     ],
+     [
+      "T0:eps0.002_II:pop",
+      0.9909506794862205
+     ],
+     [
+      "T0:eps0.005_I:pop",
+      0.9999915616907323
+     ],
+     [
+      "T0:eps0.005_II:env",
+      0.9958057292821804
+     ],
+     [
+      "T0:eps0.005_II:cell",
+      0.9928216363571034
+     ],
+     [
+      "T0:eps0.005_II:pop",
+      0.995011111840257
+     ],
+     [
+      "T0:eps0.01_I:pop",
+      0.9999979624126276
+     ],
+     [
+      "T0:eps0.01_II:cell",
+      0.998929268253621
+     ],
+     [
+      "T0:eps0.01_II:pop",
+      0.9990237206527465
+     ]
+    ],
+    "xi_M0_zero": [
+     [
+      "T0:eps0.002_I:env",
+      6.981264378138262e-11
+     ],
+     [
+      "T0:eps0.002_I:cell",
+      5.462700066764231e-11
+     ],
+     [
+      "T0:eps0.005_I:env",
+      1.0334330441092159e-10
+     ],
+     [
+      "T0:eps0.005_I:cell",
+      7.115508221779739e-11
+     ],
+     [
+      "T0:eps0.01_I:env",
+      1.1728958454826602e-10
+     ],
+     [
+      "T0:eps0.01_I:cell",
+      1.1822246171501551e-10
+     ],
+     [
+      "T1:Nin480_I:cell",
+      54855234.301429465
+     ],
+     [
+      "T1:Nin480_I:pop",
+      491599981518.70483
+     ],
+     [
+      "T1:Nin480_II:cell",
+      12984379081.260077
+     ],
+     [
+      "T1:Nin480_II:pop",
+      2.936848602399821
+     ],
+     [
+      "T1:Nin455_I:cell",
+      1.176919286399145e-11
+     ],
+     [
+      "T1:Nin455_I:pop",
+      4.6690137002106865e-12
+     ],
+     [
+      "T1:Nin455_II:pop",
+      1.762691235919777e-14
+     ]
+    ],
+    "xi_tier3": [
+     [
+      "T3:lactis:pop",
+      2.1991703310831126
+     ]
+    ]
+   }
+  },
+  {
+   "id": "H1b",
+   "kind": "予測",
+   "kind_reason": "",
+   "verdict": "不成立",
+   "as_registered": "不成立",
+   "as_registered_note": "",
+   "evidence": "線形域 24 件中 14 件で ρ1≥0.99（最小 0.8449）",
+   "data": {
+    "rho": [
+     [
+      "T0:eps0.002_I:env",
+      0.9916748932206739
+     ],
+     [
+      "T0:eps0.002_I:cell",
+      0.9953804079111547
+     ],
+     [
+      "T0:eps0.002_I:pop",
+      0.9984553043450441
+     ],
+     [
+      "T0:eps0.002_II:env",
+      0.9999863964330281
+     ],
+     [
+      "T0:eps0.002_II:cell",
+      0.9999742052441405
+     ],
+     [
+      "T0:eps0.002_II:pop",
+      0.9999985721188596
+     ],
+     [
+      "T0:eps0.005_I:env",
+      0.9649132516183394
+     ],
+     [
+      "T0:eps0.005_I:cell",
+      0.9856721978739291
+     ],
+     [
+      "T0:eps0.005_I:pop",
+      0.9964083551915363
+     ],
+     [
+      "T0:eps0.005_II:env",
+      0.9999979443658269
+     ],
+     [
+      "T0:eps0.005_II:cell",
+      0.9999968700907561
+     ],
+     [
+      "T0:eps0.005_II:pop",
+      0.9999989466922368
+     ],
+     [
+      "T0:eps0.01_I:env",
+      0.9508865888725836
+     ],
+     [
+      "T0:eps0.01_I:cell",
+      0.9498817658087505
+     ],
+     [
+      "T0:eps0.01_I:pop",
+      0.998975968567198
+     ],
+     [
+      "T0:eps0.01_II:cell",
+      0.9999996202997055
+     ],
+     [
+      "T0:eps0.01_II:pop",
+      0.9999998572263064
+     ],
+     [
+      "T1:Nin480_I:cell",
+      0.9002441174073624
+     ],
+     [
+      "T1:Nin480_I:pop",
+      0.9815223491280199
+     ],
+     [
+      "T1:Nin480_II:cell",
+      1.0
+     ],
+     [
+      "T1:Nin480_II:pop",
+      0.9705577163669024
+     ],
+     [
+      "T1:Nin455_I:cell",
+      0.8449223976377578
+     ],
+     [
+      "T1:Nin455_I:pop",
+      0.9828711983606496
+     ],
+     [
+      "T1:Nin455_II:pop",
+      0.9756221035678458
+     ]
+    ]
+   }
+  },
+  {
+   "id": "H1c",
+   "kind": "検証",
+   "kind_reason": "スコアが両方の活動について増加なら必ず正",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "M_A, M_B > M0 の 34 件中 33 件（97%）で D_× > 1e-9（閾値 80%）。D_× > 0.1 は 31 件、> 1 は 20 件。片側はどちらも許容内で同時は許容外は 5 件。件数は（設定 × プロトコル × 階層）で、独立な系の数ではない：{'T0:eps0.002': 6, 'T0:eps0.005': 6, 'T0:eps0.01': 6, 'T1:Nin600': 2, 'T1:Nin480': 2, 'T1:Nin455': 12}",
+   "data": {
+    "zero": [
+     "T1:Nin455_I:met"
+    ],
+    "ofat_pass_joint_fail": [
+     "T0:eps0.002_I:env",
+     "T0:eps0.002_I:cell",
+     "T0:eps0.002_I:pop",
+     "T0:eps0.002_II:pop",
+     "T1:Nin455_I:cell"
+    ],
+    "by_source": {
+     "T0:eps0.002": 6,
+     "T0:eps0.005": 6,
+     "T0:eps0.01": 6,
+     "T1:Nin600": 2,
+     "T1:Nin480": 2,
+     "T1:Nin455": 12
+    }
+   }
+  },
+  {
+   "id": "H1d",
+   "kind": "検証",
+   "kind_reason": "予算境界が右下がりなら極大箱は 2 つ以上",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "Tier 1 生理階層の極大長方形の数：{'Nin600_I': 1, 'Nin600_II': 1, 'Nin480_I': 7, 'Nin480_II': 5, 'Nin455_I': 2, 'Nin455_II': 1}",
+   "data": {}
+  },
+  {
+   "id": "H2a",
+   "kind": "検証",
+   "kind_reason": "Tier 0 は閉形式、Tier 1 は窒素収支",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "境界の相対誤差：Tier 0 最大 1.5e-04（5 点、二分法の刻み内）、Tier 1 最大 0.010（5 点、許容 0.10）。境界なしの予測も全て一致",
+   "data": {}
+  },
+  {
+   "id": "H2b",
+   "kind": "検証",
+   "kind_reason": "較正許容幅の定義からほぼ従う",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "Tier 0 の切替境界上で曝露較正の D_env = 0.9965〜0.9998（5 点）。生理偏差が 1 に達する点を境界とした検定（両律速則・Tier 1、results/R/h2b.json）では 0.96〜1.42",
+   "data": {}
+  },
+  {
+   "id": "H2c",
+   "kind": "予測",
+   "kind_reason": "",
+   "verdict": "不成立",
+   "as_registered": "不成立",
+   "as_registered_note": "",
+   "evidence": "符号が予測と合うのは 114/286（40%）。内訳 (N_in, 律速則, 一致, 総数)：[(600.0, 'product', 34, 42), (520.0, 'product', 34, 42), (480.0, 'liebig', 2, 10), (480.0, 'product', 20, 42), (455.0, 'liebig', 6, 24), (455.0, 'product', 8, 42), (420.0, 'liebig', 10, 42), (420.0, 'product', 0, 42)]",
+   "data": {}
+  },
+  {
+   "id": "H3a",
+   "kind": "検証",
+   "kind_reason": "命題 (iv)",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "期待した符号三つ組の割合：{'COMP': 1.0, 'INHIB': 1.0, 'KILL': 1.0, 'FEED': 1.0}（各 300 抽出、Tier 1）",
+   "data": {}
+  },
+  {
+   "id": "H3b",
+   "kind": "検証",
+   "kind_reason": "H3a と独立でない",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "4 クラスの同定精度 1.000（閾値 0.9）。7 クラスの交差検証 1.000。ただし符号だけでは INHIB・ACID・ANALOG が同じ (+,0,−) に落ち、ACID は 238/300。これらの精度は 1e-12 許容幅の桁まで使った値で、0.1 許容幅未満を 0 とし破綻抽出を除くと 7 クラス 0.991、雑音 1 許容幅で 0.894（定常のみ 0.676）。results/R/classify.json",
+   "data": {}
+  },
+  {
+   "id": "H3c",
+   "kind": "予測",
+   "kind_reason": "",
+   "verdict": "条件つき",
+   "as_registered": "不成立",
+   "as_registered_note": "後半（未宣言経路・直接型で破れる）が酸と殺傷で成り立たない",
+   "evidence": "完全な宣言の下では全機構で不等式が成立（{'COMP': 1.0, 'INHIB': 1.0, 'ACID': 1.0, 'ANALOG': 1.0, 'KILL': 1.0, 'FEED': 1.0}）＝反証条件には当たらない。未宣言経路の検出率 {'INHIB': 1.0, 'ACID': 0.0, 'ANALOG': 1.0}（ACID は 0）。直接型 KILL でもチューブ不等式そのものは破れず、直接経路は再生実験 R1 の残差で検出（D_direct/d_fast 中央値 0.66、媒介型は 0.001 以下）",
+   "data": {}
+  },
+  {
+   "id": "H4a",
+   "kind": "検証",
+   "kind_reason": "命題 (v)",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "送り手 1〜4 体で静的偏差／(n × 単体) の 1 からのずれ 最大 6.9e-13",
+   "data": {}
+  },
+  {
+   "id": "H4b",
+   "kind": "予測",
+   "kind_reason": "",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "結果を見た後に追加した実行での成立",
+   "evidence": "D≤1 の多送り手 22 点で、動的偏差の和からのずれは最大 0.071（eps0.002_to3.0, n=4, env, D=0.99。許容 0.2）。許容外の大きなステップでは劣加法になり、不足は最大 0.39（eps0.01, n=3, env, D=6.0）。許容内の検定は結果を見た後に追加した補足実行（E4_additive_small.py）",
+   "data": {}
+  },
+  {
+   "id": "H4c",
+   "kind": "予測",
+   "kind_reason": "",
+   "verdict": "不成立",
+   "as_registered": "不成立",
+   "as_registered_note": "",
+   "evidence": "N* が floor(1/<D_pair>)±1 に入るのは 72%（Wilson 0.65〜0.78、n=200）。差の最頻値は +1",
+   "data": {}
+  },
+  {
+   "id": "H4d",
+   "kind": "予測",
+   "kind_reason": "",
+   "verdict": "条件つき",
+   "as_registered": "不成立",
+   "as_registered_note": "登録した認証（素朴な予算）に偽の安全が出た＝H4 の反証条件に該当",
+   "evidence": "偽の安全／認証数（N=[2, 3, 4, 5, 6] 合計）：I 素朴 508/6553、I 構造的前提つき 0/4367、II 定常足跡＋前提 279/4367、II ブルーム補正＋前提 0/3861。素朴な予算は健全でない。前提と侵入ブルーム補正は結果を見てから足した",
+   "data": {
+    "by_N": {
+     "2": {
+      "budget_I:steady_footprint_naive": [
+       960,
+       6
+      ],
+      "budget_I:steady_footprint_with_precondition": [
+       924,
+       0
+      ],
+      "budget_I:bloom_footprint_naive": [
+       919,
+       6
+      ],
+      "budget_I:bloom_footprint_with_precondition": [
+       886,
+       0
+      ],
+      "budget_II:steady_footprint_naive": [
+       960,
+       38
+      ],
+      "budget_II:steady_footprint_with_precondition": [
+       924,
+       27
+      ],
+      "budget_II:bloom_footprint_naive": [
+       919,
+       8
+      ],
+      "budget_II:bloom_footprint_with_precondition": [
+       886,
+       0
+      ]
+     },
+     "3": {
+      "budget_I:steady_footprint_naive": [
+       1328,
+       29
+      ],
+      "budget_I:steady_footprint_with_precondition": [
+       1125,
+       0
+      ],
+      "budget_I:bloom_footprint_naive": [
+       1168,
+       25
+      ],
+      "budget_I:bloom_footprint_with_precondition": [
+       1005,
+       0
+      ],
+      "budget_II:steady_footprint_naive": [
+       1328,
+       121
+      ],
+      "budget_II:steady_footprint_with_precondition": [
+       1125,
+       71
+      ],
+      "budget_II:bloom_footprint_naive": [
+       1168,
+       28
+      ],
+      "budget_II:bloom_footprint_with_precondition": [
+       1005,
+       0
+      ]
+     },
+     "4": {
+      "budget_I:steady_footprint_naive": [
+       1666,
+       87
+      ],
+      "budget_I:steady_footprint_with_precondition": [
+       1127,
+       0
+      ],
+      "budget_I:bloom_footprint_naive": [
+       1389,
+       72
+      ],
+      "budget_I:bloom_footprint_with_precondition": [
+       978,
+       0
+      ],
+      "budget_II:steady_footprint_naive": [
+       1666,
+       238
+      ],
+      "budget_II:steady_footprint_with_precondition": [
+       1127,
+       84
+      ],
+      "budget_II:bloom_footprint_naive": [
+       1389,
+       83
+      ],
+      "budget_II:bloom_footprint_with_precondition": [
+       978,
+       0
+      ]
+     },
+     "5": {
+      "budget_I:steady_footprint_naive": [
+       1539,
+       192
+      ],
+      "budget_I:steady_footprint_with_precondition": [
+       789,
+       0
+      ],
+      "budget_I:bloom_footprint_naive": [
+       1224,
+       147
+      ],
+      "budget_I:bloom_footprint_with_precondition": [
+       665,
+       0
+      ],
+      "budget_II:steady_footprint_naive": [
+       1539,
+       344
+      ],
+      "budget_II:steady_footprint_with_precondition": [
+       789,
+       62
+      ],
+      "budget_II:bloom_footprint_naive": [
+       1224,
+       165
+      ],
+      "budget_II:bloom_footprint_with_precondition": [
+       665,
+       0
+      ]
+     },
+     "6": {
+      "budget_I:steady_footprint_naive": [
+       1060,
+       194
+      ],
+      "budget_I:steady_footprint_with_precondition": [
+       402,
+       0
+      ],
+      "budget_I:bloom_footprint_naive": [
+       805,
+       146
+      ],
+      "budget_I:bloom_footprint_with_precondition": [
+       327,
+       0
+      ],
+      "budget_II:steady_footprint_naive": [
+       1060,
+       307
+      ],
+      "budget_II:steady_footprint_with_precondition": [
+       402,
+       35
+      ],
+      "budget_II:bloom_footprint_naive": [
+       805,
+       158
+      ],
+      "budget_II:bloom_footprint_with_precondition": [
+       327,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "H5a",
+   "kind": "検証",
+   "kind_reason": "命題 (iv)",
+   "verdict": "成立",
+   "as_registered": "成立",
+   "as_registered_note": "",
+   "evidence": "平均成長率の偏差 最大 3.1e-14、W1/δ 最大 1.56（格子の 67% で >1）",
+   "data": {}
+  },
+  {
+   "id": "H5b",
+   "kind": "予測",
+   "kind_reason": "",
+   "verdict": "条件つき",
+   "as_registered": "不成立",
+   "as_registered_note": "文言どおり（環境が許容内に戻った後）に当たる例が無い",
+   "evidence": "単安定：記憶 [0.5, 0.75] 滞留時間（<1、不成立）。双安定：送り手由来の曝露が戻った後 29〜37 滞留時間以上（21/21 例が計算終了時にも W1>1 で、値は打ち切りによる下限）。全環境変数が戻る例は双安定で 0 件",
+   "data": {}
+  },
+  {
+   "id": "H6a",
+   "kind": "予測",
+   "kind_reason": "",
+   "verdict": "不成立",
+   "as_registered": "不成立",
+   "as_registered_note": "",
+   "evidence": "D_II ≥ D_I の割合：Tier 0 ライブラリ 72%（n=127、閾値 90%）、E1_tier0_grid 87%、E1_tier1_grid 66%、E4_random_N2 100%、E4_random_N3 100%、E4_random_N4 100%、E4_random_N5 100%、E4_random_N6 100%。比の中央値 1.011。反証条件（比が系統的に 1 未満）には当たらない",
+   "data": {}
+  },
+  {
+   "id": "H6b",
+   "kind": "予測",
+   "kind_reason": "",
+   "verdict": "条件つき",
+   "as_registered": "不成立",
+   "as_registered_note": "1 件が閾値 1e-3 をわずかに超える",
+   "evidence": "絶滅なし 12 シナリオの D_irr 最大 1.12e-03（閾値 1e-3 超は 1 件：['detox_A_only']）。絶滅・双安定 3 シナリオは 550 以上",
+   "data": {}
+  }
+ ]
+}

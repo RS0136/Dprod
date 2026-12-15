@@ -1,0 +1,16 @@
+# 結果を生成したときの版（Python 3.12.16）
+numpy==2.5.5
+scipy==1.18.1
+numba==0.68.1
+llvmlite==0.50.0
+SALib==1.6.0
+scikit-learn==1.10.0
+joblib==1.6.0
+matplotlib==3.11.2
+PyYAML==6.0.4
+pytest==9.2.0
+libroadrunner==2.12.0
+antimony==3.3.0
+python-libsbml==5.22.0
+pandas==3.1.2
+openpyxl==3.1.5
